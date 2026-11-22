@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T07:54:21.667105+00:00",
+  "updated_at": "2026-11-22T07:41:07.215782+00:00",
   "locale": "en-id",
   "total_scanned": 235,
   "top_discounts": [
@@ -69,6 +69,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-NEEDFORSPEED2022"
     },
     {
+      "id": "UP1001-PPSA05813_00-8185911092060169",
+      "name": "The Quarry for PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1108890,
+      "base_price_display": "Rp 1,108,890",
+      "discounted_price": 110889,
+      "discounted_price_display": "Rp 110,889",
+      "discount_percent": 90,
+      "lowest_price": 110889,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/NTT9SfB3wDOxYDrbNuxlADVU.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA05813_00-8185911092060169"
+    },
+    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -83,6 +99,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
+    },
+    {
+      "id": "UP0006-CUSA23249_00-KINGSTONGAME0000",
+      "name": "Battlefield™ 2042 PS4 (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 942390,
+      "base_price_display": "Rp 942,390",
+      "discounted_price": 94239,
+      "discounted_price_display": "Rp 94,239",
+      "discount_percent": 90,
+      "lowest_price": 94239,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/a34d5dadfc7c63020fcf025fefc74a254855c920899ba0b4.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA23249_00-KINGSTONGAME0000"
     },
     {
       "id": "UP1018-CUSA00133_00-ASIA000000000064",
@@ -132,22 +164,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/huLsTFyulvj2fC0nbRaVUChw.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
-    },
-    {
-      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
-      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
     },
     {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
@@ -200,20 +216,20 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA09285_00-HW2LEGENDEDITION"
     },
     {
-      "id": "UP0006-PPSA08236_00-ARTEMISDLXED0000",
-      "name": "Immortals of Aveum™ Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER1",
+      "name": "Assassin's Creed Origins - Digital Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
-        "PS5"
+        "PS4"
       ],
-      "base_price": 1253190,
-      "base_price_display": "Rp 1,253,190",
-      "discounted_price": 187978,
-      "discounted_price_display": "Rp 187,978",
+      "base_price": 1137750,
+      "base_price_display": "Rp 1,137,750",
+      "discounted_price": 170662,
+      "discounted_price_display": "Rp 170,662",
       "discount_percent": 85,
-      "lowest_price": 187978,
+      "lowest_price": 170662,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202303/3014/4408e81ce440a04271713ae2a839083b77fd2dc12865c9d6.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA08236_00-ARTEMISDLXED0000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER1"
     },
     {
       "id": "UP0006-PPSA07783_00-APPLEJACKGAME000",
@@ -310,22 +326,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
-    },
-    {
-      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
-      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 664890,
-      "base_price_display": "Rp 664,890",
-      "discounted_price": 99733,
-      "discounted_price_display": "Rp 99,733",
-      "discount_percent": 85,
-      "lowest_price": 99733,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ],
   "all_time_lows": [
@@ -395,6 +395,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-NEEDFORSPEED2022"
     },
     {
+      "id": "UP1001-PPSA05813_00-8185911092060169",
+      "name": "The Quarry for PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1108890,
+      "base_price_display": "Rp 1,108,890",
+      "discounted_price": 110889,
+      "discounted_price_display": "Rp 110,889",
+      "discount_percent": 90,
+      "lowest_price": 110889,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/NTT9SfB3wDOxYDrbNuxlADVU.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA05813_00-8185911092060169"
+    },
+    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -409,6 +425,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
+    },
+    {
+      "id": "UP0006-CUSA23249_00-KINGSTONGAME0000",
+      "name": "Battlefield™ 2042 PS4 (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 942390,
+      "base_price_display": "Rp 942,390",
+      "discounted_price": 94239,
+      "discounted_price_display": "Rp 94,239",
+      "discount_percent": 90,
+      "lowest_price": 94239,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/a34d5dadfc7c63020fcf025fefc74a254855c920899ba0b4.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA23249_00-KINGSTONGAME0000"
     },
     {
       "id": "UP1018-CUSA00133_00-ASIA000000000064",
@@ -458,22 +490,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/huLsTFyulvj2fC0nbRaVUChw.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
-    },
-    {
-      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
-      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
     },
     {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
@@ -526,20 +542,20 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA09285_00-HW2LEGENDEDITION"
     },
     {
-      "id": "UP0006-PPSA08236_00-ARTEMISDLXED0000",
-      "name": "Immortals of Aveum™ Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER1",
+      "name": "Assassin's Creed Origins - Digital Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
-        "PS5"
+        "PS4"
       ],
-      "base_price": 1253190,
-      "base_price_display": "Rp 1,253,190",
-      "discounted_price": 187978,
-      "discounted_price_display": "Rp 187,978",
+      "base_price": 1137750,
+      "base_price_display": "Rp 1,137,750",
+      "discounted_price": 170662,
+      "discounted_price_display": "Rp 170,662",
       "discount_percent": 85,
-      "lowest_price": 187978,
+      "lowest_price": 170662,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202303/3014/4408e81ce440a04271713ae2a839083b77fd2dc12865c9d6.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA08236_00-ARTEMISDLXED0000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER1"
     },
     {
       "id": "UP0006-PPSA07783_00-APPLEJACKGAME000",
@@ -636,22 +652,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
-    },
-    {
-      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
-      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 664890,
-      "base_price_display": "Rp 664,890",
-      "discounted_price": 99733,
-      "discounted_price_display": "Rp 99,733",
-      "discount_percent": 85,
-      "lowest_price": 99733,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ]
 }
