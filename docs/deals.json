@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T08:29:45.436323+00:00",
+  "updated_at": "2026-11-24T10:37:05.352455+00:00",
   "locale": "en-id",
   "total_scanned": 235,
   "top_discounts": [
@@ -86,22 +86,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01464_00-KINGSTONGAME0000"
     },
     {
-      "id": "UP1001-PPSA05813_00-8185911092060169",
-      "name": "The Quarry for PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1108890,
-      "base_price_display": "Rp 1,108,890",
-      "discounted_price": 110889,
-      "discounted_price_display": "Rp 110,889",
-      "discount_percent": 90,
-      "lowest_price": 110889,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/NTT9SfB3wDOxYDrbNuxlADVU.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA05813_00-8185911092060169"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -327,6 +311,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
+    },
+    {
+      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
+      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 664890,
+      "base_price_display": "Rp 664,890",
+      "discounted_price": 99733,
+      "discounted_price_display": "Rp 99,733",
+      "discount_percent": 85,
+      "lowest_price": 99733,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ],
   "all_time_lows": [
@@ -413,22 +413,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01464_00-KINGSTONGAME0000"
     },
     {
-      "id": "UP1001-PPSA05813_00-8185911092060169",
-      "name": "The Quarry for PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1108890,
-      "base_price_display": "Rp 1,108,890",
-      "discounted_price": 110889,
-      "discounted_price_display": "Rp 110,889",
-      "discount_percent": 90,
-      "lowest_price": 110889,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/NTT9SfB3wDOxYDrbNuxlADVU.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA05813_00-8185911092060169"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -654,6 +638,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
+    },
+    {
+      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
+      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 664890,
+      "base_price_display": "Rp 664,890",
+      "discounted_price": 99733,
+      "discounted_price_display": "Rp 99,733",
+      "discount_percent": 85,
+      "lowest_price": 99733,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ]
 }
