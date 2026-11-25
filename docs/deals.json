@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T10:37:05.352455+00:00",
+  "updated_at": "2026-11-25T09:27:03.758653+00:00",
   "locale": "en-id",
   "total_scanned": 235,
   "top_discounts": [
@@ -249,6 +249,39 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
     },
     {
+      "id": "UP0082-PPSA01748_00-DXM0000000000001",
+      "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 138028,
+      "discounted_price_display": "Rp 138,028",
+      "discount_percent": 85,
+      "lowest_price": 138028,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
+    },
+    {
+      "id": "UP4108-CUSA08090_00-ASIASTARGAMEUS00",
+      "name": "WARRIORS ALL-STARS (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 880230,
+      "base_price_display": "Rp 880,230",
+      "discounted_price": 132034,
+      "discounted_price_display": "Rp 132,034",
+      "discount_percent": 85,
+      "lowest_price": 132034,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP4108/CUSA08090_00/0urnsXEYswpTeLWc1MKp6rTwf1jD2NzpgYQOc2ewt20A0x1GD0Ry0cweP2KRkvMb.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP4108-CUSA08090_00-ASIASTARGAMEUS00"
+    },
+    {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
       "name": "Mortal Kombat™ 1 (English)",
       "platforms": [
@@ -295,38 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
-    },
-    {
-      "id": "EP0001-CUSA05625_00-ASIAACEMPIRE0000",
-      "name": "Assassin's Creed Origins - Digital Standard Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 731490,
-      "base_price_display": "Rp 731,490",
-      "discounted_price": 109723,
-      "discounted_price_display": "Rp 109,723",
-      "discount_percent": 85,
-      "lowest_price": 109723,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
-    },
-    {
-      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
-      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 664890,
-      "base_price_display": "Rp 664,890",
-      "discounted_price": 99733,
-      "discounted_price_display": "Rp 99,733",
-      "discount_percent": 85,
-      "lowest_price": 99733,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ],
   "all_time_lows": [
@@ -576,6 +577,39 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
     },
     {
+      "id": "UP0082-PPSA01748_00-DXM0000000000001",
+      "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 138028,
+      "discounted_price_display": "Rp 138,028",
+      "discount_percent": 85,
+      "lowest_price": 138028,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
+    },
+    {
+      "id": "UP4108-CUSA08090_00-ASIASTARGAMEUS00",
+      "name": "WARRIORS ALL-STARS (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 880230,
+      "base_price_display": "Rp 880,230",
+      "discounted_price": 132034,
+      "discounted_price_display": "Rp 132,034",
+      "discount_percent": 85,
+      "lowest_price": 132034,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP4108/CUSA08090_00/0urnsXEYswpTeLWc1MKp6rTwf1jD2NzpgYQOc2ewt20A0x1GD0Ry0cweP2KRkvMb.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP4108-CUSA08090_00-ASIASTARGAMEUS00"
+    },
+    {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
       "name": "Mortal Kombat™ 1 (English)",
       "platforms": [
@@ -622,38 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
-    },
-    {
-      "id": "EP0001-CUSA05625_00-ASIAACEMPIRE0000",
-      "name": "Assassin's Creed Origins - Digital Standard Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 731490,
-      "base_price_display": "Rp 731,490",
-      "discounted_price": 109723,
-      "discounted_price_display": "Rp 109,723",
-      "discount_percent": 85,
-      "lowest_price": 109723,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
-    },
-    {
-      "id": "EP1018-PPSA22946_00-HARRYPOTTER17000",
-      "name": "LEGO®  Harry Potter™ Collection (English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 664890,
-      "base_price_display": "Rp 664,890",
-      "discounted_price": 99733,
-      "discounted_price_display": "Rp 99,733",
-      "discount_percent": 85,
-      "lowest_price": 99733,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/3018/538204565d33af5a5a98b18cdfb4ce59cb568e5db75c9a2b.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
     }
   ]
 }
