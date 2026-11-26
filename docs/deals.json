@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T09:27:03.758653+00:00",
+  "updated_at": "2026-11-26T09:04:39.544123+00:00",
   "locale": "en-id",
   "total_scanned": 235,
   "top_discounts": [
@@ -167,6 +167,22 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
     },
     {
+      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
+      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
+    },
+    {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
       "name": "Metro Exodus (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -312,22 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
-    },
-    {
-      "id": "UP0006-CUSA08724_00-ASIA000000000010",
-      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 786990,
-      "base_price_display": "Rp 786,990",
-      "discounted_price": 118048,
-      "discounted_price_display": "Rp 118,048",
-      "discount_percent": 85,
-      "lowest_price": 118048,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ],
   "all_time_lows": [
@@ -495,6 +495,22 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
     },
     {
+      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
+      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
+    },
+    {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
       "name": "Metro Exodus (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -640,22 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
-    },
-    {
-      "id": "UP0006-CUSA08724_00-ASIA000000000010",
-      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 786990,
-      "base_price_display": "Rp 786,990",
-      "discounted_price": 118048,
-      "discounted_price_display": "Rp 118,048",
-      "discount_percent": 85,
-      "lowest_price": 118048,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ]
 }
