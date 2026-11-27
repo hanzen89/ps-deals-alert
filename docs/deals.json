@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-26T09:04:39.544123+00:00",
+  "updated_at": "2026-11-27T09:21:39.233044+00:00",
   "locale": "en-id",
-  "total_scanned": 235,
+  "total_scanned": 236,
   "top_discounts": [
     {
       "id": "HP1018-PPSA01866_00-LEGOSWTSSGE00000",
@@ -282,22 +282,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
     },
     {
-      "id": "UP4108-CUSA08090_00-ASIASTARGAMEUS00",
-      "name": "WARRIORS ALL-STARS (English Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 880230,
-      "base_price_display": "Rp 880,230",
-      "discounted_price": 132034,
-      "discounted_price_display": "Rp 132,034",
-      "discount_percent": 85,
-      "lowest_price": 132034,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP4108/CUSA08090_00/0urnsXEYswpTeLWc1MKp6rTwf1jD2NzpgYQOc2ewt20A0x1GD0Ry0cweP2KRkvMb.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP4108-CUSA08090_00-ASIASTARGAMEUS00"
-    },
-    {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
       "name": "Mortal Kombat™ 1 (English)",
       "platforms": [
@@ -328,6 +312,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
+    },
+    {
+      "id": "UP0006-CUSA08724_00-ASIA000000000010",
+      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 786990,
+      "base_price_display": "Rp 786,990",
+      "discounted_price": 118048,
+      "discounted_price_display": "Rp 118,048",
+      "discount_percent": 85,
+      "lowest_price": 118048,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ],
   "all_time_lows": [
@@ -610,22 +610,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
     },
     {
-      "id": "UP4108-CUSA08090_00-ASIASTARGAMEUS00",
-      "name": "WARRIORS ALL-STARS (English Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 880230,
-      "base_price_display": "Rp 880,230",
-      "discounted_price": 132034,
-      "discounted_price_display": "Rp 132,034",
-      "discount_percent": 85,
-      "lowest_price": 132034,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP4108/CUSA08090_00/0urnsXEYswpTeLWc1MKp6rTwf1jD2NzpgYQOc2ewt20A0x1GD0Ry0cweP2KRkvMb.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP4108-CUSA08090_00-ASIASTARGAMEUS00"
-    },
-    {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
       "name": "Mortal Kombat™ 1 (English)",
       "platforms": [
@@ -656,6 +640,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
+    },
+    {
+      "id": "UP0006-CUSA08724_00-ASIA000000000010",
+      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 786990,
+      "base_price_display": "Rp 786,990",
+      "discounted_price": 118048,
+      "discounted_price_display": "Rp 118,048",
+      "discount_percent": 85,
+      "lowest_price": 118048,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ]
 }
