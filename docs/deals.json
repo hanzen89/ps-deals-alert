@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-27T09:21:39.233044+00:00",
+  "updated_at": "2026-11-28T08:37:19.469305+00:00",
   "locale": "en-id",
-  "total_scanned": 236,
+  "total_scanned": 235,
   "top_discounts": [
     {
       "id": "HP1018-PPSA01866_00-LEGOSWTSSGE00000",
@@ -19,6 +19,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/Z8k6gplRa9RaMoenEPbmi0R5.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSSGE00000"
+    },
+    {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER1",
+      "name": "LEGO® DC Super-Villains Deluxe Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1127760,
+      "base_price_display": "Rp 1,127,760",
+      "discounted_price": 112776,
+      "discounted_price_display": "Rp 112,776",
+      "discount_percent": 90,
+      "lowest_price": 112776,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER1"
     },
     {
       "id": "UP0006-CUSA15081_00-ASIA000000000002",
@@ -167,6 +183,22 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
     },
     {
+      "id": "UP1018-CUSA04408_00-ASIAPLACEHOLDER0",
+      "name": "Middle-earth™: Shadow of War™ (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 831279,
+      "base_price_display": "Rp 831,279",
+      "discounted_price": 83127,
+      "discounted_price_display": "Rp 83,127",
+      "discount_percent": 90,
+      "lowest_price": 83127,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIAPLACEHOLDER0"
+    },
+    {
       "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
       "name": "MXGP 2021 - The Official Motocross Videogame (English)",
       "platforms": [
@@ -296,38 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
-    },
-    {
-      "id": "EP0001-CUSA04294_00-ASIAPLACEHOLDER1",
-      "name": "Watch Dogs 2 - Digital Gold Edition (Simplified Chinese, English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 842490,
-      "base_price_display": "Rp 842,490",
-      "discounted_price": 126373,
-      "discounted_price_display": "Rp 126,373",
-      "discount_percent": 85,
-      "lowest_price": 126373,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
-    },
-    {
-      "id": "UP0006-CUSA08724_00-ASIA000000000010",
-      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 786990,
-      "base_price_display": "Rp 786,990",
-      "discounted_price": 118048,
-      "discounted_price_display": "Rp 118,048",
-      "discount_percent": 85,
-      "lowest_price": 118048,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ],
   "all_time_lows": [
@@ -349,6 +349,22 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSSGE00000"
     },
     {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER1",
+      "name": "LEGO® DC Super-Villains Deluxe Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1127760,
+      "base_price_display": "Rp 1,127,760",
+      "discounted_price": 112776,
+      "discounted_price_display": "Rp 112,776",
+      "discount_percent": 90,
+      "lowest_price": 112776,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER1"
+    },
+    {
       "id": "UP0006-CUSA15081_00-ASIA000000000002",
       "name": "Need for Speed™ Heat Deluxe Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -495,6 +511,22 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
     },
     {
+      "id": "UP1018-CUSA04408_00-ASIAPLACEHOLDER0",
+      "name": "Middle-earth™: Shadow of War™ (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 831279,
+      "base_price_display": "Rp 831,279",
+      "discounted_price": 83127,
+      "discounted_price_display": "Rp 83,127",
+      "discount_percent": 90,
+      "lowest_price": 83127,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIAPLACEHOLDER0"
+    },
+    {
       "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
       "name": "MXGP 2021 - The Official Motocross Videogame (English)",
       "platforms": [
@@ -624,38 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
-    },
-    {
-      "id": "EP0001-CUSA04294_00-ASIAPLACEHOLDER1",
-      "name": "Watch Dogs 2 - Digital Gold Edition (Simplified Chinese, English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 842490,
-      "base_price_display": "Rp 842,490",
-      "discounted_price": 126373,
-      "discounted_price_display": "Rp 126,373",
-      "discount_percent": 85,
-      "lowest_price": 126373,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAPLACEHOLDER1"
-    },
-    {
-      "id": "UP0006-CUSA08724_00-ASIA000000000010",
-      "name": "Battlefield™ V (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 786990,
-      "base_price_display": "Rp 786,990",
-      "discounted_price": 118048,
-      "discounted_price_display": "Rp 118,048",
-      "discount_percent": 85,
-      "lowest_price": 118048,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/CMyTUxgeMmcaJFJvnYltXzG7.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA08724_00-ASIA000000000010"
     }
   ]
 }
