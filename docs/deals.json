@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T08:37:19.469305+00:00",
+  "updated_at": "2026-11-29T08:12:37.998269+00:00",
   "locale": "en-id",
-  "total_scanned": 235,
+  "total_scanned": 234,
   "top_discounts": [
     {
       "id": "HP1018-PPSA01866_00-LEGOSWTSSGE00000",
@@ -85,23 +85,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-NEEDFORSPEED2022"
     },
     {
-      "id": "UP0006-PPSA01464_00-KINGSTONGAME0000",
-      "name": "Battlefield™ 2042 PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1119990,
-      "base_price_display": "Rp 1,119,990",
-      "discounted_price": 111999,
-      "discounted_price_display": "Rp 111,999",
-      "discount_percent": 90,
-      "lowest_price": 111999,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/a34d5dadfc7c63020fcf025fefc74a254855c920899ba0b4.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01464_00-KINGSTONGAME0000"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -116,6 +99,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
+    },
+    {
+      "id": "UP1001-PPSA01462_00-0000000OAKNGSIEA",
+      "name": "Borderlands 3 PS4™ &  PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 987900,
+      "base_price_display": "Rp 987,900",
+      "discounted_price": 98790,
+      "discounted_price_display": "Rp 98,790",
+      "discount_percent": 90,
+      "lowest_price": 98790,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0603/D8bqTJ9i0USuwiHsb3ssfNXY.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA01462_00-0000000OAKNGSIEA"
     },
     {
       "id": "UP0006-CUSA23249_00-KINGSTONGAME0000",
@@ -197,22 +197,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
-      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
     },
     {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
@@ -297,6 +281,38 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
     },
     {
+      "id": "EP0001-CUSA05847_00-ASIAPLACEHOLDER1",
+      "name": "Far Cry® 5 Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1082250,
+      "base_price_display": "Rp 1,082,250",
+      "discounted_price": 162337,
+      "discounted_price_display": "Rp 162,337",
+      "discount_percent": 85,
+      "lowest_price": 162337,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0522/469e32e3e6fe47e9644ba345fb6500566f50bf7bd4d9cb75.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05847_00-ASIAPLACEHOLDER1"
+    },
+    {
+      "id": "EP0006-CUSA19515_00-METR000000000000",
+      "name": "Mass Effect™ Legendary Edition (English, Japanese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 942390,
+      "base_price_display": "Rp 942,390",
+      "discounted_price": 141358,
+      "discounted_price_display": "Rp 141,358",
+      "discount_percent": 85,
+      "lowest_price": 141358,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP0006-CUSA19515_00-METR000000000000"
+    },
+    {
       "id": "UP0082-PPSA01748_00-DXM0000000000001",
       "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -312,22 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
-    },
-    {
-      "id": "UP1018-PPSA07570_00-MKONE00000000000",
-      "name": "Mortal Kombat™ 1 (English)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 876900,
-      "base_price_display": "Rp 876,900",
-      "discounted_price": 131535,
-      "discounted_price_display": "Rp 131,535",
-      "discount_percent": 85,
-      "lowest_price": 131535,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
     }
   ],
   "all_time_lows": [
@@ -413,23 +413,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-NEEDFORSPEED2022"
     },
     {
-      "id": "UP0006-PPSA01464_00-KINGSTONGAME0000",
-      "name": "Battlefield™ 2042 PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1119990,
-      "base_price_display": "Rp 1,119,990",
-      "discounted_price": 111999,
-      "discounted_price_display": "Rp 111,999",
-      "discount_percent": 90,
-      "lowest_price": 111999,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/a34d5dadfc7c63020fcf025fefc74a254855c920899ba0b4.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01464_00-KINGSTONGAME0000"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -444,6 +427,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
+    },
+    {
+      "id": "UP1001-PPSA01462_00-0000000OAKNGSIEA",
+      "name": "Borderlands 3 PS4™ &  PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 987900,
+      "base_price_display": "Rp 987,900",
+      "discounted_price": 98790,
+      "discounted_price_display": "Rp 98,790",
+      "discount_percent": 90,
+      "lowest_price": 98790,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0603/D8bqTJ9i0USuwiHsb3ssfNXY.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA01462_00-0000000OAKNGSIEA"
     },
     {
       "id": "UP0006-CUSA23249_00-KINGSTONGAME0000",
@@ -525,22 +525,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "EP4356-CUSA28534_00-MXGP2021FULLGAME",
-      "name": "MXGP 2021 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2209/bixw18w6eYVjg5Xti2pobwsT.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA28534_00-MXGP2021FULLGAME"
     },
     {
       "id": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
@@ -625,6 +609,38 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
     },
     {
+      "id": "EP0001-CUSA05847_00-ASIAPLACEHOLDER1",
+      "name": "Far Cry® 5 Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1082250,
+      "base_price_display": "Rp 1,082,250",
+      "discounted_price": 162337,
+      "discounted_price_display": "Rp 162,337",
+      "discount_percent": 85,
+      "lowest_price": 162337,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0522/469e32e3e6fe47e9644ba345fb6500566f50bf7bd4d9cb75.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05847_00-ASIAPLACEHOLDER1"
+    },
+    {
+      "id": "EP0006-CUSA19515_00-METR000000000000",
+      "name": "Mass Effect™ Legendary Edition (English, Japanese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 942390,
+      "base_price_display": "Rp 942,390",
+      "discounted_price": 141358,
+      "discounted_price_display": "Rp 141,358",
+      "discount_percent": 85,
+      "lowest_price": 141358,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP0006-CUSA19515_00-METR000000000000"
+    },
+    {
       "id": "UP0082-PPSA01748_00-DXM0000000000001",
       "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -640,22 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
-    },
-    {
-      "id": "UP1018-PPSA07570_00-MKONE00000000000",
-      "name": "Mortal Kombat™ 1 (English)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 876900,
-      "base_price_display": "Rp 876,900",
-      "discounted_price": 131535,
-      "discounted_price_display": "Rp 131,535",
-      "discount_percent": 85,
-      "lowest_price": 131535,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
     }
   ]
 }
