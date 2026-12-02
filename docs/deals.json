@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:55:44.960075+00:00",
+  "updated_at": "2026-12-02T22:18:19.643455+00:00",
   "locale": "en-id",
-  "total_scanned": 208,
+  "total_scanned": 231,
   "top_discounts": [
     {
       "id": "UP1018-PPSA01593_00-HGLEGACYQUIDDELX",
@@ -19,6 +19,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0221/64ee5bd86c8028d74a2773263fd3cfe27f002bdf120ec7cd.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
+    },
+    {
+      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
+      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1419690,
+      "base_price_display": "Rp 1,419,690",
+      "discounted_price": 141969,
+      "discounted_price_display": "Rp 141,969",
+      "discount_percent": 90,
+      "lowest_price": 141969,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
     },
     {
       "id": "HP5846-PPSA18830_00-0000000000000DX2",
@@ -87,21 +104,21 @@
       "store_url": "https://store.playstation.com/en-id/product/UP3050-PPSA02261_00-DL2DIGITALEXTRAS"
     },
     {
-      "id": "EP5205-CUSA17784_00-0857835784566515",
-      "name": "Detective Reborn Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "HP1018-PPSA01866_00-LSWTSSBNDLEDELUX",
+      "name": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition PS4 & PS5 (English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4",
         "PS5"
       ],
-      "base_price": 1108890,
-      "base_price_display": "Rp 1,108,890",
-      "discounted_price": 110889,
-      "discounted_price_display": "Rp 110,889",
+      "base_price": 1032300,
+      "base_price_display": "Rp 1,032,300",
+      "discounted_price": 103230,
+      "discounted_price_display": "Rp 103,230",
       "discount_percent": 90,
-      "lowest_price": 110889,
+      "lowest_price": 103230,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0108/df1508b2b1b95f6a264889f8995d52b61111b90a87df0282.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-CUSA17784_00-0857835784566515"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2223/EjYKZE7SnyLYyb44HESZlxWS.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LSWTSSBNDLEDELUX"
     },
     {
       "id": "UP0006-CUSA15081_00-ASIA000000000001",
@@ -118,6 +135,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2915/aUUKe9ufdkY0V8WlUbwK7RnO.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
+    },
+    {
+      "id": "HP5846-PPSA08862_00-0000000000000000",
+      "name": "SAMURAI MAIDEN (PS4 & PS5) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1008/bBOdQDeDkrKM86mXvRVusFm7.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA08862_00-0000000000000000"
     },
     {
       "id": "EP5205-PPSA01978_00-SHCODELUXE000000",
@@ -137,6 +171,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA01978_00-SHCODELUXE000000"
     },
     {
+      "id": "UP1018-CUSA10992_00-ASIA000000000000",
+      "name": "Injustice™ 2 - Legendary Edition (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/spXil8sfIJIxAHn77Kc9VpI534T6pQ1o6YpXRnfe91e2ENVcurjy7BSfSbztE47v.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
+    },
+    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -153,8 +203,8 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
-      "id": "UP1018-CUSA10992_00-ASIA000000000000",
-      "name": "Injustice™ 2 - Legendary Edition (English Ver.)",
+      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
+      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
         "PS4"
       ],
@@ -165,8 +215,8 @@
       "discount_percent": 90,
       "lowest_price": 89799,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/spXil8sfIJIxAHn77Kc9VpI534T6pQ1o6YpXRnfe91e2ENVcurjy7BSfSbztE47v.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
       "id": "UP0283-PPSA04340_00-6295996030780486",
@@ -186,6 +236,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
+      "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
+      "name": "Dead Island 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500"
+    },
+    {
       "id": "EP0700-CUSA05033_00-ASIA000000000001",
       "name": "Sword Art Online: Hollow Realization Deluxe Edition (English)",
       "platforms": [
@@ -200,6 +267,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2923/F7gKUBLubd4RuFFGDDGa3p22.png",
       "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA05033_00-ASIA000000000001"
+    },
+    {
+      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
+      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
     },
     {
       "id": "EP4062-CUSA14350_00-SRTTRDRDXGAME001",
@@ -235,100 +318,20 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
-      "id": "EP4356-PPSA01646_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA01646_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
+      "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
+      "base_price": 387390,
+      "base_price_display": "Rp 387,390",
+      "discounted_price": 38739,
+      "discounted_price_display": "Rp 38,739",
       "discount_percent": 90,
-      "lowest_price": 47619,
+      "lowest_price": 38739,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP8638-CUSA45900_00-0514472334954772",
-      "name": "Bakery Simulator (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 220890,
-      "base_price_display": "Rp 220,890",
-      "discounted_price": 22089,
-      "discounted_price_display": "Rp 22,089",
-      "discount_percent": 90,
-      "lowest_price": 22089,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0616/ce3b089e88ff84b1ce05b139d05e18f72b5e53ffb4871ca2.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP8638-CUSA45900_00-0514472334954772"
-    },
-    {
-      "id": "JP0082-PPSA08664_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (JP/EN ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
-    },
-    {
-      "id": "HP0082-PPSA08670_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
     }
   ],
   "all_time_lows": [
@@ -350,6 +353,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
     },
     {
+      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
+      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1419690,
+      "base_price_display": "Rp 1,419,690",
+      "discounted_price": 141969,
+      "discounted_price_display": "Rp 141,969",
+      "discount_percent": 90,
+      "lowest_price": 141969,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
+    },
+    {
       "id": "HP5846-PPSA18830_00-0000000000000DX2",
       "name": "CUSTOM MECH WARS ULTIMATE EDITION (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -416,21 +436,21 @@
       "store_url": "https://store.playstation.com/en-id/product/UP3050-PPSA02261_00-DL2DIGITALEXTRAS"
     },
     {
-      "id": "EP5205-CUSA17784_00-0857835784566515",
-      "name": "Detective Reborn Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "HP1018-PPSA01866_00-LSWTSSBNDLEDELUX",
+      "name": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition PS4 & PS5 (English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4",
         "PS5"
       ],
-      "base_price": 1108890,
-      "base_price_display": "Rp 1,108,890",
-      "discounted_price": 110889,
-      "discounted_price_display": "Rp 110,889",
+      "base_price": 1032300,
+      "base_price_display": "Rp 1,032,300",
+      "discounted_price": 103230,
+      "discounted_price_display": "Rp 103,230",
       "discount_percent": 90,
-      "lowest_price": 110889,
+      "lowest_price": 103230,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0108/df1508b2b1b95f6a264889f8995d52b61111b90a87df0282.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-CUSA17784_00-0857835784566515"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2223/EjYKZE7SnyLYyb44HESZlxWS.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LSWTSSBNDLEDELUX"
     },
     {
       "id": "UP0006-CUSA15081_00-ASIA000000000001",
@@ -447,6 +467,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2915/aUUKe9ufdkY0V8WlUbwK7RnO.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
+    },
+    {
+      "id": "HP5846-PPSA08862_00-0000000000000000",
+      "name": "SAMURAI MAIDEN (PS4 & PS5) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1008/bBOdQDeDkrKM86mXvRVusFm7.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA08862_00-0000000000000000"
     },
     {
       "id": "EP5205-PPSA01978_00-SHCODELUXE000000",
@@ -466,6 +503,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA01978_00-SHCODELUXE000000"
     },
     {
+      "id": "UP1018-CUSA10992_00-ASIA000000000000",
+      "name": "Injustice™ 2 - Legendary Edition (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/spXil8sfIJIxAHn77Kc9VpI534T6pQ1o6YpXRnfe91e2ENVcurjy7BSfSbztE47v.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
+    },
+    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -482,8 +535,8 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
-      "id": "UP1018-CUSA10992_00-ASIA000000000000",
-      "name": "Injustice™ 2 - Legendary Edition (English Ver.)",
+      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
+      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
         "PS4"
       ],
@@ -494,8 +547,8 @@
       "discount_percent": 90,
       "lowest_price": 89799,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/spXil8sfIJIxAHn77Kc9VpI534T6pQ1o6YpXRnfe91e2ENVcurjy7BSfSbztE47v.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
       "id": "UP0283-PPSA04340_00-6295996030780486",
@@ -515,6 +568,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
+      "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
+      "name": "Dead Island 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500"
+    },
+    {
       "id": "EP0700-CUSA05033_00-ASIA000000000001",
       "name": "Sword Art Online: Hollow Realization Deluxe Edition (English)",
       "platforms": [
@@ -529,6 +599,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2923/F7gKUBLubd4RuFFGDDGa3p22.png",
       "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA05033_00-ASIA000000000001"
+    },
+    {
+      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
+      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
     },
     {
       "id": "EP4062-CUSA14350_00-SRTTRDRDXGAME001",
@@ -564,100 +650,20 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
-      "id": "EP4356-PPSA01646_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA01646_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
+      "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
+      "base_price": 387390,
+      "base_price_display": "Rp 387,390",
+      "discounted_price": 38739,
+      "discounted_price_display": "Rp 38,739",
       "discount_percent": 90,
-      "lowest_price": 47619,
+      "lowest_price": 38739,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP8638-CUSA45900_00-0514472334954772",
-      "name": "Bakery Simulator (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 220890,
-      "base_price_display": "Rp 220,890",
-      "discounted_price": 22089,
-      "discounted_price_display": "Rp 22,089",
-      "discount_percent": 90,
-      "lowest_price": 22089,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0616/ce3b089e88ff84b1ce05b139d05e18f72b5e53ffb4871ca2.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP8638-CUSA45900_00-0514472334954772"
-    },
-    {
-      "id": "JP0082-PPSA08664_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (JP/EN ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
-    },
-    {
-      "id": "HP0082-PPSA08670_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
     }
   ]
 }
