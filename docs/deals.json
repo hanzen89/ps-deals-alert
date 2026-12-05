@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T01:39:15.589348+00:00",
+  "updated_at": "2026-12-05T08:41:25.216045+00:00",
   "locale": "en-id",
-  "total_scanned": 234,
+  "total_scanned": 237,
   "top_discounts": [
     {
       "id": "UP1018-PPSA01593_00-HGLEGACYQUIDDELX",
@@ -36,22 +36,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
-    },
-    {
-      "id": "HP5846-PPSA18830_00-0000000000000DX2",
-      "name": "CUSTOM MECH WARS ULTIMATE EDITION (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1278720,
-      "base_price_display": "Rp 1,278,720",
-      "discounted_price": 127872,
-      "discounted_price_display": "Rp 127,872",
-      "discount_percent": 90,
-      "lowest_price": 127872,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2610/bfbc5e43f8550039ca4bb58e43a3590fc3fcf808b4f7d605.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA18830_00-0000000000000DX2"
     },
     {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
@@ -153,22 +137,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
-      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
-    },
-    {
       "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
       "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -183,6 +151,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
+    },
+    {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
+      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
       "id": "UP0283-PPSA04340_00-6295996030780486",
@@ -252,6 +236,23 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
+      "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
+      "name": "HITMAN World of Assassination Part One (Simplified Chinese, English, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2009/38fd014dfa784c15fd848a08fdfb9906084e160e24a1db8f.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
+    },
+    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -266,38 +267,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP8638-CUSA45900_00-0514472334954772",
-      "name": "Bakery Simulator (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 220890,
-      "base_price_display": "Rp 220,890",
-      "discounted_price": 22089,
-      "discounted_price_display": "Rp 22,089",
-      "discount_percent": 90,
-      "lowest_price": 22089,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0616/ce3b089e88ff84b1ce05b139d05e18f72b5e53ffb4871ca2.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP8638-CUSA45900_00-0514472334954772"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -330,6 +299,39 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+    },
+    {
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
+      "discount_percent": 85,
+      "lowest_price": 133200,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
+    },
+    {
+      "id": "HP2696-PPSA06496_00-ESCAPEACADEMYP5H",
+      "name": "Escape Academy (English)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 309690,
+      "base_price_display": "Rp 309,690",
+      "discounted_price": 46453,
+      "discounted_price_display": "Rp 46,453",
+      "discount_percent": 85,
+      "lowest_price": 46453,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0518/WZCoTmyDDQGreN2I4gExtJI0.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP2696-PPSA06496_00-ESCAPEACADEMYP5H"
     }
   ],
   "all_time_lows": [
@@ -368,22 +370,6 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
     },
     {
-      "id": "HP5846-PPSA18830_00-0000000000000DX2",
-      "name": "CUSTOM MECH WARS ULTIMATE EDITION (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1278720,
-      "base_price_display": "Rp 1,278,720",
-      "discounted_price": 127872,
-      "discounted_price_display": "Rp 127,872",
-      "discount_percent": 90,
-      "lowest_price": 127872,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2610/bfbc5e43f8550039ca4bb58e43a3590fc3fcf808b4f7d605.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA18830_00-0000000000000DX2"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
       "name": "Hogwarts Legacy: Digital Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -483,22 +469,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
-      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
-    },
-    {
       "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
       "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -513,6 +483,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
+    },
+    {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
+      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
       "id": "UP0283-PPSA04340_00-6295996030780486",
@@ -582,6 +568,23 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
+      "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
+      "name": "HITMAN World of Assassination Part One (Simplified Chinese, English, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2009/38fd014dfa784c15fd848a08fdfb9906084e160e24a1db8f.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
+    },
+    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -596,38 +599,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP8638-CUSA45900_00-0514472334954772",
-      "name": "Bakery Simulator (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 220890,
-      "base_price_display": "Rp 220,890",
-      "discounted_price": 22089,
-      "discounted_price_display": "Rp 22,089",
-      "discount_percent": 90,
-      "lowest_price": 22089,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0616/ce3b089e88ff84b1ce05b139d05e18f72b5e53ffb4871ca2.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP8638-CUSA45900_00-0514472334954772"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -660,6 +631,39 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+    },
+    {
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
+      "discount_percent": 85,
+      "lowest_price": 133200,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
+    },
+    {
+      "id": "HP2696-PPSA06496_00-ESCAPEACADEMYP5H",
+      "name": "Escape Academy (English)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 309690,
+      "base_price_display": "Rp 309,690",
+      "discounted_price": 46453,
+      "discounted_price_display": "Rp 46,453",
+      "discount_percent": 85,
+      "lowest_price": 46453,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0518/WZCoTmyDDQGreN2I4gExtJI0.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP2696-PPSA06496_00-ESCAPEACADEMYP5H"
     }
   ]
 }
