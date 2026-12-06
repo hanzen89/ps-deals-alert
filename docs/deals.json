@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T08:41:25.216045+00:00",
+  "updated_at": "2026-12-06T08:26:49.334816+00:00",
   "locale": "en-id",
-  "total_scanned": 237,
+  "total_scanned": 240,
   "top_discounts": [
     {
       "id": "UP1018-PPSA01593_00-HGLEGACYQUIDDELX",
@@ -69,6 +69,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1918/z0mHHoGCoBBYdrCXVVMg2OD3.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
+    },
+    {
+      "id": "HP5846-PPSA05642_00-RELAYERSET000000",
+      "name": "Relayer Digital Premium Edition PS4 & PS5 (English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1149960,
+      "base_price_display": "Rp 1,149,960",
+      "discounted_price": 114996,
+      "discounted_price_display": "Rp 114,996",
+      "discount_percent": 90,
+      "lowest_price": 114996,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1111/kIboJiThVTfXz4Ks1dA6MBeI.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA05642_00-RELAYERSET000000"
     },
     {
       "id": "UP3050-PPSA02261_00-DL2DIGITALEXTRAS",
@@ -169,21 +186,20 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
-      "id": "UP0283-PPSA04340_00-6295996030780486",
-      "name": "Avatar The Last Airbender: Quest for Balance (English)",
+      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
+      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
-        "PS4",
-        "PS5"
+        "PS4"
       ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
       "discount_percent": 90,
-      "lowest_price": 77589,
+      "lowest_price": 89799,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -201,6 +217,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500"
+    },
+    {
+      "id": "UP0283-PPSA04340_00-6295996030780486",
+      "name": "Avatar The Last Airbender: Quest for Balance (English)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
       "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
@@ -299,39 +332,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
-    },
-    {
-      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
-      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 888000,
-      "base_price_display": "Rp 888,000",
-      "discounted_price": 133200,
-      "discounted_price_display": "Rp 133,200",
-      "discount_percent": 85,
-      "lowest_price": 133200,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "HP2696-PPSA06496_00-ESCAPEACADEMYP5H",
-      "name": "Escape Academy (English)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 46453,
-      "discounted_price_display": "Rp 46,453",
-      "discount_percent": 85,
-      "lowest_price": 46453,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0518/WZCoTmyDDQGreN2I4gExtJI0.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP2696-PPSA06496_00-ESCAPEACADEMYP5H"
     }
   ],
   "all_time_lows": [
@@ -403,6 +403,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
     },
     {
+      "id": "HP5846-PPSA05642_00-RELAYERSET000000",
+      "name": "Relayer Digital Premium Edition PS4 & PS5 (English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1149960,
+      "base_price_display": "Rp 1,149,960",
+      "discounted_price": 114996,
+      "discounted_price_display": "Rp 114,996",
+      "discount_percent": 90,
+      "lowest_price": 114996,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1111/kIboJiThVTfXz4Ks1dA6MBeI.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP5846-PPSA05642_00-RELAYERSET000000"
+    },
+    {
       "id": "UP3050-PPSA02261_00-DL2DIGITALEXTRAS",
       "name": "Dying Light 2 Stay Human: Digital Extras Edition PS5 (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -501,21 +518,20 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
-      "id": "UP0283-PPSA04340_00-6295996030780486",
-      "name": "Avatar The Last Airbender: Quest for Balance (English)",
+      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
+      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
-        "PS4",
-        "PS5"
+        "PS4"
       ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
       "discount_percent": 90,
-      "lowest_price": 77589,
+      "lowest_price": 89799,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -533,6 +549,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500"
+    },
+    {
+      "id": "UP0283-PPSA04340_00-6295996030780486",
+      "name": "Avatar The Last Airbender: Quest for Balance (English)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
       "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
@@ -631,39 +664,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
-    },
-    {
-      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
-      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 888000,
-      "base_price_display": "Rp 888,000",
-      "discounted_price": 133200,
-      "discounted_price_display": "Rp 133,200",
-      "discount_percent": 85,
-      "lowest_price": 133200,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "HP2696-PPSA06496_00-ESCAPEACADEMYP5H",
-      "name": "Escape Academy (English)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 46453,
-      "discounted_price_display": "Rp 46,453",
-      "discount_percent": 85,
-      "lowest_price": 46453,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0518/WZCoTmyDDQGreN2I4gExtJI0.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP2696-PPSA06496_00-ESCAPEACADEMYP5H"
     }
   ]
 }
