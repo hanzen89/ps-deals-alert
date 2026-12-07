@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:26:49.334816+00:00",
+  "updated_at": "2026-12-07T09:18:36.614483+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -71,6 +71,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
     },
     {
+      "id": "UP0006-PPSA01716_00-DELUXEEDITION000",
+      "name": "Need for Speed™ Unbound Palace Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1253190,
+      "base_price_display": "Rp 1,253,190",
+      "discounted_price": 125319,
+      "discounted_price_display": "Rp 125,319",
+      "discount_percent": 90,
+      "lowest_price": 125319,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/c8nj3BAJ2xeKxf8qGQeEiebR.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-DELUXEEDITION000"
+    },
+    {
       "id": "HP5846-PPSA05642_00-RELAYERSET000000",
       "name": "Relayer Digital Premium Edition PS4 & PS5 (English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -170,22 +186,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
-      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
-      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
-    },
-    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -200,6 +200,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
+      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -236,6 +252,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
+      "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
+      "name": "Sniper Ghost Warrior Contracts (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 622710,
+      "base_price_display": "Rp 622,710",
+      "discounted_price": 62271,
+      "discounted_price_display": "Rp 62,271",
+      "discount_percent": 90,
+      "lowest_price": 62271,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/cfn/11307lxpxwizVvSTKrPIz1ZjNtVL8KbdKcEoEL-Ln8ywd6HsvM3kSa1KtEkBJBCs0ps-muU3xXS7_NvmCS-buOfP8R4eULfH.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
+    },
+    {
       "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
       "name": "MXGP 2020 - The Official Motocross Videogame (English)",
       "platforms": [
@@ -250,23 +282,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
       "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
@@ -286,6 +301,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
     },
     {
+      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
+      "name": "Saints Row: The Third Remastered (English, Korean)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
+    },
+    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -300,38 +332,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
-    },
-    {
-      "id": "JP0082-PPSA08664_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (JP/EN ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
-    },
-    {
-      "id": "HP0082-PPSA08670_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     }
   ],
   "all_time_lows": [
@@ -403,6 +403,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
     },
     {
+      "id": "UP0006-PPSA01716_00-DELUXEEDITION000",
+      "name": "Need for Speed™ Unbound Palace Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1253190,
+      "base_price_display": "Rp 1,253,190",
+      "discounted_price": 125319,
+      "discounted_price_display": "Rp 125,319",
+      "discount_percent": 90,
+      "lowest_price": 125319,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/c8nj3BAJ2xeKxf8qGQeEiebR.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-DELUXEEDITION000"
+    },
+    {
       "id": "HP5846-PPSA05642_00-RELAYERSET000000",
       "name": "Relayer Digital Premium Edition PS4 & PS5 (English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -502,22 +518,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
-      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
-      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
-    },
-    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -532,6 +532,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
+      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -568,6 +584,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
+      "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
+      "name": "Sniper Ghost Warrior Contracts (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 622710,
+      "base_price_display": "Rp 622,710",
+      "discounted_price": 62271,
+      "discounted_price_display": "Rp 62,271",
+      "discount_percent": 90,
+      "lowest_price": 62271,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/cfn/11307lxpxwizVvSTKrPIz1ZjNtVL8KbdKcEoEL-Ln8ywd6HsvM3kSa1KtEkBJBCs0ps-muU3xXS7_NvmCS-buOfP8R4eULfH.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
+    },
+    {
       "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
       "name": "MXGP 2020 - The Official Motocross Videogame (English)",
       "platforms": [
@@ -582,23 +614,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
-    },
-    {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
     },
     {
       "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
@@ -618,6 +633,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
     },
     {
+      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
+      "name": "Saints Row: The Third Remastered (English, Korean)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
+    },
+    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -632,38 +664,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2608/98fc97e2534e559e027e5d2ceab001fb6c0c339a26baf9c9.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP1018-CUSA02010_00-DLCLASSICEDITION"
-    },
-    {
-      "id": "JP0082-PPSA08664_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (JP/EN ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
-    },
-    {
-      "id": "HP0082-PPSA08670_00-0978938405039882",
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1131090,
-      "base_price_display": "Rp 1,131,090",
-      "discounted_price": 169663,
-      "discounted_price_display": "Rp 169,663",
-      "discount_percent": 85,
-      "lowest_price": 169663,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     }
   ]
 }
