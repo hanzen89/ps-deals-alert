@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:32:24.793014+00:00",
+  "updated_at": "2026-12-09T12:14:27.325977+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -153,22 +153,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
-      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
-    },
-    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -183,6 +167,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
+      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
       "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
@@ -484,22 +484,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
-      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
-    },
-    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -514,6 +498,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
+      "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
     },
     {
       "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
