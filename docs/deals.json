@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:14:27.325977+00:00",
+  "updated_at": "2026-12-10T14:58:11.056434+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -21,23 +21,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
     },
     {
-      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
-      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1419690,
-      "base_price_display": "Rp 1,419,690",
-      "discounted_price": 141969,
-      "discounted_price_display": "Rp 141,969",
-      "discount_percent": 90,
-      "lowest_price": 141969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
       "name": "Hogwarts Legacy: Digital Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -153,22 +136,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
-      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
-    },
-    {
       "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
       "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -183,6 +150,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
+    },
+    {
+      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
+      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
       "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
@@ -251,6 +234,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
     },
     {
+      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
+      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
+    },
+    {
       "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
       "name": "HITMAN World of Assassination Part One (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -266,22 +265,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2009/38fd014dfa784c15fd848a08fdfb9906084e160e24a1db8f.png",
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
-    },
-    {
-      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
     },
     {
       "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
@@ -331,6 +314,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
+    },
+    {
+      "id": "HP0082-PPSA08670_00-0978938405039882",
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1131090,
+      "base_price_display": "Rp 1,131,090",
+      "discounted_price": 169663,
+      "discounted_price_display": "Rp 169,663",
+      "discount_percent": 85,
+      "lowest_price": 169663,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     }
   ],
   "all_time_lows": [
@@ -352,23 +351,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
     },
     {
-      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
-      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1419690,
-      "base_price_display": "Rp 1,419,690",
-      "discounted_price": 141969,
-      "discounted_price_display": "Rp 141,969",
-      "discount_percent": 90,
-      "lowest_price": 141969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
-    },
-    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
       "name": "Hogwarts Legacy: Digital Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -484,22 +466,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA10992_00-ASIA000000000000"
     },
     {
-      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
-      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
-    },
-    {
       "id": "UP1018-CUSA04408_00-ASIASOWDEFEDIT00",
       "name": "Middle-earth™: Shadow of War™ Definitive Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -514,6 +480,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA04408_00-ASIASOWDEFEDIT00"
+    },
+    {
+      "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
+      "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
       "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
@@ -582,6 +564,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
     },
     {
+      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
+      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 47619,
+      "discounted_price_display": "Rp 47,619",
+      "discount_percent": 90,
+      "lowest_price": 47619,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
+    },
+    {
       "id": "UP4572-PPSA01768_00-000000WOAPARTONE",
       "name": "HITMAN World of Assassination Part One (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -597,22 +595,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2009/38fd014dfa784c15fd848a08fdfb9906084e160e24a1db8f.png",
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
-    },
-    {
-      "id": "EP4356-CUSA23824_00-MXGP2020FULLGAME",
-      "name": "MXGP 2020 - The Official Motocross Videogame (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA23824_00-MXGP2020FULLGAME"
     },
     {
       "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
@@ -662,6 +644,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0978938405039882"
+    },
+    {
+      "id": "HP0082-PPSA08670_00-0978938405039882",
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition (TC/SC/KR ver) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1131090,
+      "base_price_display": "Rp 1,131,090",
+      "discounted_price": 169663,
+      "discounted_price_display": "Rp 169,663",
+      "discount_percent": 85,
+      "lowest_price": 169663,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     }
   ]
 }
