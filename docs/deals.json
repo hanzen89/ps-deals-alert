@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:58:11.056434+00:00",
+  "updated_at": "2026-12-11T15:59:11.235084+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -168,22 +168,6 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
-      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
-      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
-    },
-    {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
       "name": "Dead Island 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -267,23 +251,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
     },
     {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
-    },
-    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -330,6 +297,38 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+    },
+    {
+      "id": "EP4062-CUSA11741_00-ASIA000000000000",
+      "name": "Dakar 18 (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1101120,
+      "base_price_display": "Rp 1,101,120",
+      "discounted_price": 165168,
+      "discounted_price_display": "Rp 165,168",
+      "discount_percent": 85,
+      "lowest_price": 165168,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000005",
+      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1086690,
+      "base_price_display": "Rp 1,086,690",
+      "discounted_price": 163003,
+      "discounted_price_display": "Rp 163,003",
+      "discount_percent": 85,
+      "lowest_price": 163003,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
     }
   ],
   "all_time_lows": [
@@ -498,22 +497,6 @@
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
     },
     {
-      "id": "HP1018-CUSA11774_00-ASIAPLACEHOLDER0",
-      "name": "LEGO® DC Super-Villains (English/Chinese/Korean Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 897990,
-      "base_price_display": "Rp 897,990",
-      "discounted_price": 89799,
-      "discounted_price_display": "Rp 89,799",
-      "discount_percent": 90,
-      "lowest_price": 89799,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA11774_00-ASIAPLACEHOLDER0"
-    },
-    {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
       "name": "Dead Island 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -597,23 +580,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4572-PPSA01768_00-000000WOAPARTONE"
     },
     {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
-    },
-    {
       "id": "EP1018-CUSA02010_00-DLCLASSICEDITION",
       "name": "Dying Light - Essentials Edition (Simplified Chinese, English, Traditional Chinese)",
       "platforms": [
@@ -660,6 +626,38 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
+    },
+    {
+      "id": "EP4062-CUSA11741_00-ASIA000000000000",
+      "name": "Dakar 18 (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1101120,
+      "base_price_display": "Rp 1,101,120",
+      "discounted_price": 165168,
+      "discounted_price_display": "Rp 165,168",
+      "discount_percent": 85,
+      "lowest_price": 165168,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000005",
+      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1086690,
+      "base_price_display": "Rp 1,086,690",
+      "discounted_price": 163003,
+      "discounted_price_display": "Rp 163,003",
+      "discount_percent": 85,
+      "lowest_price": 163003,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
     }
   ]
 }
