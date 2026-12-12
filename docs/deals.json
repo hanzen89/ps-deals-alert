@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:59:11.235084+00:00",
+  "updated_at": "2026-12-12T15:15:59.036731+00:00",
   "locale": "en-id",
-  "total_scanned": 240,
+  "total_scanned": 236,
   "top_discounts": [
     {
       "id": "UP1018-PPSA01593_00-HGLEGACYQUIDDELX",
@@ -19,6 +19,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0221/64ee5bd86c8028d74a2773263fd3cfe27f002bdf120ec7cd.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
+    },
+    {
+      "id": "UP1018-PPSA02223_00-GOTHAMKNIGHTSDLX",
+      "name": "Gotham Knights: Deluxe (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1320900,
+      "base_price_display": "Rp 1,320,900",
+      "discounted_price": 132090,
+      "discounted_price_display": "Rp 132,090",
+      "discount_percent": 90,
+      "lowest_price": 132090,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2118/p3mfNGJE0L7ma1gEqFuwDSvD.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA02223_00-GOTHAMKNIGHTSDLX"
     },
     {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
@@ -52,22 +68,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1918/z0mHHoGCoBBYdrCXVVMg2OD3.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
-    },
-    {
-      "id": "UP0006-PPSA01716_00-DELUXEEDITION000",
-      "name": "Need for Speed™ Unbound Palace Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1253190,
-      "base_price_display": "Rp 1,253,190",
-      "discounted_price": 125319,
-      "discounted_price_display": "Rp 125,319",
-      "discount_percent": 90,
-      "lowest_price": 125319,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/c8nj3BAJ2xeKxf8qGQeEiebR.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-DELUXEEDITION000"
     },
     {
       "id": "UP3050-PPSA02261_00-DL2DIGITALEXTRAS",
@@ -166,6 +166,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "HP1018-CUSA09065_00-LEGONINJAGOMOVIE",
+      "name": "LEGO® NINJAGO® Movie Video Game (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 88800,
+      "discounted_price_display": "Rp 88,800",
+      "discount_percent": 90,
+      "lowest_price": 88800,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Ca4Ktnlx0l3iWZWEg9jHFyWJ.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09065_00-LEGONINJAGOMOVIE"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -299,36 +315,20 @@
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     },
     {
-      "id": "EP4062-CUSA11741_00-ASIA000000000000",
-      "name": "Dakar 18 (English)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 1101120,
-      "base_price_display": "Rp 1,101,120",
-      "discounted_price": 165168,
-      "discounted_price_display": "Rp 165,168",
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
       "discount_percent": 85,
-      "lowest_price": 165168,
+      "lowest_price": 133200,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000005",
-      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1086690,
-      "base_price_display": "Rp 1,086,690",
-      "discounted_price": 163003,
-      "discounted_price_display": "Rp 163,003",
-      "discount_percent": 85,
-      "lowest_price": 163003,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
     }
   ],
   "all_time_lows": [
@@ -350,6 +350,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX"
     },
     {
+      "id": "UP1018-PPSA02223_00-GOTHAMKNIGHTSDLX",
+      "name": "Gotham Knights: Deluxe (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1320900,
+      "base_price_display": "Rp 1,320,900",
+      "discounted_price": 132090,
+      "discounted_price_display": "Rp 132,090",
+      "discount_percent": 90,
+      "lowest_price": 132090,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2118/p3mfNGJE0L7ma1gEqFuwDSvD.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA02223_00-GOTHAMKNIGHTSDLX"
+    },
+    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
       "name": "Hogwarts Legacy: Digital Deluxe Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -381,22 +397,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1918/z0mHHoGCoBBYdrCXVVMg2OD3.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA03845_00-DSBDLXEDITION000"
-    },
-    {
-      "id": "UP0006-PPSA01716_00-DELUXEEDITION000",
-      "name": "Need for Speed™ Unbound Palace Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 1253190,
-      "base_price_display": "Rp 1,253,190",
-      "discounted_price": 125319,
-      "discounted_price_display": "Rp 125,319",
-      "discount_percent": 90,
-      "lowest_price": 125319,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/c8nj3BAJ2xeKxf8qGQeEiebR.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-DELUXEEDITION000"
     },
     {
       "id": "UP3050-PPSA02261_00-DL2DIGITALEXTRAS",
@@ -495,6 +495,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09881_00-SHOWTIME00000000"
+    },
+    {
+      "id": "HP1018-CUSA09065_00-LEGONINJAGOMOVIE",
+      "name": "LEGO® NINJAGO® Movie Video Game (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 88800,
+      "discounted_price_display": "Rp 88,800",
+      "discount_percent": 90,
+      "lowest_price": 88800,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Ca4Ktnlx0l3iWZWEg9jHFyWJ.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-CUSA09065_00-LEGONINJAGOMOVIE"
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -628,36 +644,20 @@
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     },
     {
-      "id": "EP4062-CUSA11741_00-ASIA000000000000",
-      "name": "Dakar 18 (English)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 1101120,
-      "base_price_display": "Rp 1,101,120",
-      "discounted_price": 165168,
-      "discounted_price_display": "Rp 165,168",
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
       "discount_percent": 85,
-      "lowest_price": 165168,
+      "lowest_price": 133200,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000005",
-      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1086690,
-      "base_price_display": "Rp 1,086,690",
-      "discounted_price": 163003,
-      "discounted_price_display": "Rp 163,003",
-      "discount_percent": 85,
-      "lowest_price": 163003,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
     }
   ]
 }
