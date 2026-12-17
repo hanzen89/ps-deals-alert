@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T12:00:10.468451+00:00",
+  "updated_at": "2026-12-17T06:48:44.436526+00:00",
   "locale": "en-id",
-  "total_scanned": 235,
+  "total_scanned": 236,
   "top_discounts": [
     {
       "id": "EP5205-CUSA17784_00-TSCSH789BUNDLE00",
@@ -120,22 +120,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
-      "id": "EP4321-CUSA14619_00-1159737969385308",
-      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
-      "discount_percent": 90,
-      "lowest_price": 77589,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
-    },
-    {
       "id": "EP4356-PPSA08592_00-SUPERCROSS6FGAME",
       "name": "Monster Energy Supercross - The Official Videogame 6 PS4 & PS5 (English)",
       "platforms": [
@@ -153,6 +137,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
     },
     {
+      "id": "EP4321-CUSA14619_00-1159737969385308",
+      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+    },
+    {
       "id": "EP4008-CUSA13152_00-THESINKINGCITYUA",
       "name": "The Sinking City (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -167,23 +167,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3014/Bgfw4A4spwY7KoryOqn8L8IU.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4008-CUSA13152_00-THESINKINGCITYUA"
-    },
-    {
-      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
-      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
     },
     {
       "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
@@ -329,6 +312,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000005",
+      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1086690,
+      "base_price_display": "Rp 1,086,690",
+      "discounted_price": 163003,
+      "discounted_price_display": "Rp 163,003",
+      "discount_percent": 85,
+      "lowest_price": 163003,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
     }
   ],
   "all_time_lows": [
@@ -449,22 +448,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
-      "id": "EP4321-CUSA14619_00-1159737969385308",
-      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
-      "discount_percent": 90,
-      "lowest_price": 77589,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
-    },
-    {
       "id": "EP4356-PPSA08592_00-SUPERCROSS6FGAME",
       "name": "Monster Energy Supercross - The Official Videogame 6 PS4 & PS5 (English)",
       "platforms": [
@@ -482,6 +465,22 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
     },
     {
+      "id": "EP4321-CUSA14619_00-1159737969385308",
+      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 775890,
+      "base_price_display": "Rp 775,890",
+      "discounted_price": 77589,
+      "discounted_price_display": "Rp 77,589",
+      "discount_percent": 90,
+      "lowest_price": 77589,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+    },
+    {
       "id": "EP4008-CUSA13152_00-THESINKINGCITYUA",
       "name": "The Sinking City (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -496,23 +495,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3014/Bgfw4A4spwY7KoryOqn8L8IU.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4008-CUSA13152_00-THESINKINGCITYUA"
-    },
-    {
-      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
-      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
     },
     {
       "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
@@ -658,6 +640,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000005",
+      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1086690,
+      "base_price_display": "Rp 1,086,690",
+      "discounted_price": 163003,
+      "discounted_price_display": "Rp 163,003",
+      "discount_percent": 85,
+      "lowest_price": 163003,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
     }
   ]
 }
