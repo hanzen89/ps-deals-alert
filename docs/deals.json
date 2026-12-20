@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:52:02.784282+00:00",
+  "updated_at": "2026-12-20T05:49:28.595350+00:00",
   "locale": "en-id",
   "total_scanned": 236,
   "top_discounts": [
@@ -70,6 +70,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
     },
     {
+      "id": "EP4356-CUSA10100_00-ASIA000000000001",
+      "name": "RIDE 3 - Gold Edition (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000001"
+    },
+    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -137,8 +153,8 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
     },
     {
-      "id": "EP4008-CUSA13152_00-THESINKINGCITYUA",
-      "name": "The Sinking City (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "EP4321-CUSA14619_00-1159737969385308",
+      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
@@ -149,8 +165,25 @@
       "discount_percent": 90,
       "lowest_price": 77589,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3014/Bgfw4A4spwY7KoryOqn8L8IU.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4008-CUSA13152_00-THESINKINGCITYUA"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+    },
+    {
+      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
+      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
     },
     {
       "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
@@ -217,23 +250,6 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA14350_00-SRTTRDRDXGAME001"
     },
     {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
-    },
-    {
       "id": "EP4356-CUSA10585_00-ASIA000000000000",
       "name": "MXGP PRO (English)",
       "platforms": [
@@ -248,6 +264,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000006",
+      "name": "Far Cry 5 Gold Edition + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1426350,
+      "base_price_display": "Rp 1,426,350",
+      "discounted_price": 213952,
+      "discounted_price_display": "Rp 213,952",
+      "discount_percent": 85,
+      "lowest_price": 213952,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0700/zTW7MntB0UTCEhIV6O3ITEtw.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000006"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -296,38 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000005",
-      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1086690,
-      "base_price_display": "Rp 1,086,690",
-      "discounted_price": 163003,
-      "discounted_price_display": "Rp 163,003",
-      "discount_percent": 85,
-      "lowest_price": 163003,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
-    },
-    {
-      "id": "EP0700-CUSA09243_00-ASIANNK2GAMEPE00",
-      "name": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1010100,
-      "base_price_display": "Rp 1,010,100",
-      "discounted_price": 151515,
-      "discounted_price_display": "Rp 151,515",
-      "discount_percent": 85,
-      "lowest_price": 151515,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Mxg7it0jdi5OqitPHhFZEg9Q.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA09243_00-ASIANNK2GAMEPE00"
     }
   ],
   "all_time_lows": [
@@ -398,6 +398,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
     },
     {
+      "id": "EP4356-CUSA10100_00-ASIA000000000001",
+      "name": "RIDE 3 - Gold Edition (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000001"
+    },
+    {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
       "name": "LEGO® The Incredibles (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -465,8 +481,8 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
     },
     {
-      "id": "EP4008-CUSA13152_00-THESINKINGCITYUA",
-      "name": "The Sinking City (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "EP4321-CUSA14619_00-1159737969385308",
+      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
@@ -477,8 +493,25 @@
       "discount_percent": 90,
       "lowest_price": 77589,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3014/Bgfw4A4spwY7KoryOqn8L8IU.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4008-CUSA13152_00-THESINKINGCITYUA"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+    },
+    {
+      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
+      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
     },
     {
       "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
@@ -545,23 +578,6 @@
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA14350_00-SRTTRDRDXGAME001"
     },
     {
-      "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000"
-    },
-    {
       "id": "EP4356-CUSA10585_00-ASIA000000000000",
       "name": "MXGP PRO (English)",
       "platforms": [
@@ -576,6 +592,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0001-CUSA13885_00-ASIA000000000006",
+      "name": "Far Cry 5 Gold Edition + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1426350,
+      "base_price_display": "Rp 1,426,350",
+      "discounted_price": 213952,
+      "discounted_price_display": "Rp 213,952",
+      "discount_percent": 85,
+      "lowest_price": 213952,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0700/zTW7MntB0UTCEhIV6O3ITEtw.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000006"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -624,38 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
       "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000005",
-      "name": "Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1086690,
-      "base_price_display": "Rp 1,086,690",
-      "discounted_price": 163003,
-      "discounted_price_display": "Rp 163,003",
-      "discount_percent": 85,
-      "lowest_price": 163003,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/fOwuyvoyhfYDr7vxvPA5NwQ5.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000005"
-    },
-    {
-      "id": "EP0700-CUSA09243_00-ASIANNK2GAMEPE00",
-      "name": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1010100,
-      "base_price_display": "Rp 1,010,100",
-      "discounted_price": 151515,
-      "discounted_price_display": "Rp 151,515",
-      "discount_percent": 85,
-      "lowest_price": 151515,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Mxg7it0jdi5OqitPHhFZEg9Q.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA09243_00-ASIANNK2GAMEPE00"
     }
   ]
 }
