@@ -1,57 +1,23 @@
 {
-  "updated_at": "2026-12-20T05:49:28.595350+00:00",
+  "updated_at": "2026-12-21T06:43:10.220622+00:00",
   "locale": "en-id",
-  "total_scanned": 236,
+  "total_scanned": 239,
   "top_discounts": [
     {
-      "id": "EP5205-CUSA17784_00-TSCSH789BUNDLE00",
-      "name": "Sherlock Holmes - Absolute Deduction bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
+      "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4",
         "PS5"
       ],
-      "base_price": 1885890,
-      "base_price_display": "Rp 1,885,890",
-      "discounted_price": 150871,
-      "discounted_price_display": "Rp 150,871",
-      "discount_percent": 92,
-      "lowest_price": 150871,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0407/sgseCRuxNUkCdKPPCvayTPJW.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-CUSA17784_00-TSCSH789BUNDLE00"
-    },
-    {
-      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
-      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1419690,
-      "base_price_display": "Rp 1,419,690",
-      "discounted_price": 141969,
-      "discounted_price_display": "Rp 141,969",
+      "base_price": 1098900,
+      "base_price_display": "Rp 1,098,900",
+      "discounted_price": 109890,
+      "discounted_price_display": "Rp 109,890",
       "discount_percent": 90,
-      "lowest_price": 141969,
+      "lowest_price": 109890,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
-    },
-    {
-      "id": "EP0700-CUSA10246_00-ASIACODEVEINDX00",
-      "name": "CODE VEIN DELUXE EDITION (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1142190,
-      "base_price_display": "Rp 1,142,190",
-      "discounted_price": 114219,
-      "discounted_price_display": "Rp 114,219",
-      "discount_percent": 90,
-      "lowest_price": 114219,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2919/163X7w87V0fD5okYWNBgyQDV.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA10246_00-ASIACODEVEINDX00"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
     },
     {
       "id": "UP0006-CUSA15081_00-ASIA000000000001",
@@ -68,22 +34,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2915/aUUKe9ufdkY0V8WlUbwK7RnO.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
-    },
-    {
-      "id": "EP4356-CUSA10100_00-ASIA000000000001",
-      "name": "RIDE 3 - Gold Edition (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 920190,
-      "base_price_display": "Rp 920,190",
-      "discounted_price": 92019,
-      "discounted_price_display": "Rp 92,019",
-      "discount_percent": 90,
-      "lowest_price": 92019,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000001"
     },
     {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
@@ -136,41 +86,24 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
-      "id": "EP4356-PPSA08592_00-SUPERCROSS6FGAME",
-      "name": "Monster Energy Supercross - The Official Videogame 6 PS4 & PS5 (English)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
-      "discount_percent": 90,
-      "lowest_price": 77589,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1716/TlQuq99UF27VuYJMDdqBWpst.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
-    },
-    {
-      "id": "EP4321-CUSA14619_00-1159737969385308",
-      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "EP0700-CUSA14054_00-ASIAFULLGAME0000",
+      "name": "ONE PIECE World Seeker (English, Japanese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
+      "base_price": 754800,
+      "base_price_display": "Rp 754,800",
+      "discounted_price": 75480,
+      "discounted_price_display": "Rp 75,480",
       "discount_percent": 90,
-      "lowest_price": 77589,
+      "lowest_price": 75480,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+      "cover_url": "https://image.api.playstation.com/cdn/EP0700/CUSA14054_00/CeQLVbEMQgppqRIz9iNPtdIY9wxhrSZJTZ5Z9bQGRhZDohZ4MsRrqHwRz37WlQkr.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA14054_00-ASIAFULLGAME0000"
     },
     {
-      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
-      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "UP2047-PPSA02395_00-821MEEGOLDEDGEN9",
+      "name": "Metro Exodus: Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4",
         "PS5"
@@ -182,104 +115,40 @@
       "discount_percent": 90,
       "lowest_price": 64269,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP2047-PPSA02395_00-821MEEGOLDEDGEN9"
     },
     {
-      "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
-      "name": "Sniper Ghost Warrior Contracts (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "HP0700-CUSA11187_00-SET0000000000015",
+      "name": "Shadow of the Tomb Raider: Definitive Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 622710,
-      "base_price_display": "Rp 622,710",
-      "discounted_price": 62271,
-      "discounted_price_display": "Rp 62,271",
+      "base_price": 563880,
+      "base_price_display": "Rp 563,880",
+      "discounted_price": 56388,
+      "discounted_price_display": "Rp 56,388",
       "discount_percent": 90,
-      "lowest_price": 62271,
+      "lowest_price": 56388,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/cfn/11307lxpxwizVvSTKrPIz1ZjNtVL8KbdKcEoEL-Ln8ywd6HsvM3kSa1KtEkBJBCs0ps-muU3xXS7_NvmCS-buOfP8R4eULfH.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0823/JMUrhnDCKHirq6XLl4KN9R2e.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP0700-CUSA11187_00-SET0000000000015"
     },
     {
-      "id": "EP0700-CUSA05033_00-ASIA000000000001",
-      "name": "Sword Art Online: Hollow Realization Deluxe Edition (English)",
+      "id": "UP0006-PPSA01716_00-COMPLETEEDITION0",
+      "name": "Need for Speed™ Unbound Ultimate Collection (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4"
+        "PS5"
       ],
-      "base_price": 553890,
-      "base_price_display": "Rp 553,890",
-      "discounted_price": 55389,
-      "discounted_price_display": "Rp 55,389",
-      "discount_percent": 90,
-      "lowest_price": 55389,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2923/F7gKUBLubd4RuFFGDDGa3p22.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA05033_00-ASIA000000000001"
-    },
-    {
-      "id": "EP4356-CUSA10100_00-ASIA000000000000",
-      "name": "RIDE 3 (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000000"
-    },
-    {
-      "id": "EP4062-CUSA14350_00-SRTTRDRDXGAME001",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA14350_00-SRTTRDRDXGAME001"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000006",
-      "name": "Far Cry 5 Gold Edition + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1426350,
-      "base_price_display": "Rp 1,426,350",
-      "discounted_price": 213952,
-      "discounted_price_display": "Rp 213,952",
+      "base_price": 1330890,
+      "base_price_display": "Rp 1,330,890",
+      "discounted_price": 199633,
+      "discounted_price_display": "Rp 199,633",
       "discount_percent": 85,
-      "lowest_price": 213952,
+      "lowest_price": 199633,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0700/zTW7MntB0UTCEhIV6O3ITEtw.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000006"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/5189b73892748dacb9a2e054ddbcb29f0bb482ddf09636c0.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-COMPLETEEDITION0"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -314,72 +183,168 @@
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     },
     {
-      "id": "EP4062-CUSA11741_00-ASIA000000000000",
-      "name": "Dakar 18 (English)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 1101120,
-      "base_price_display": "Rp 1,101,120",
-      "discounted_price": 165168,
-      "discounted_price_display": "Rp 165,168",
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
       "discount_percent": 85,
-      "lowest_price": 165168,
+      "lowest_price": 133200,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
+    },
+    {
+      "id": "UP1018-PPSA07570_00-MKONE00000000000",
+      "name": "Mortal Kombat™ 1 (English)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 876900,
+      "base_price_display": "Rp 876,900",
+      "discounted_price": 131535,
+      "discounted_price_display": "Rp 131,535",
+      "discount_percent": 85,
+      "lowest_price": 131535,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
+    },
+    {
+      "id": "JP0082-PPSA08664_00-0783148264580163",
+      "name": "FINAL FANTASY VII REBIRTH (JP/EN ver) (English, Japanese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 809190,
+      "base_price_display": "Rp 809,190",
+      "discounted_price": 121378,
+      "discounted_price_display": "Rp 121,378",
+      "discount_percent": 85,
+      "lowest_price": 121378,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
+    },
+    {
+      "id": "JP0001-PPSA01594_00-MADSTANDARTED000",
+      "name": "Riders Republic PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 653790,
+      "base_price_display": "Rp 653,790",
+      "discounted_price": 98068,
+      "discounted_price_display": "Rp 98,068",
+      "discount_percent": 85,
+      "lowest_price": 98068,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
+    },
+    {
+      "id": "UP1018-CUSA12563_00-ASIA000000000000",
+      "name": "Scribblenauts Mega Pack (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 632700,
+      "base_price_display": "Rp 632,700",
+      "discounted_price": 94905,
+      "discounted_price_display": "Rp 94,905",
+      "discount_percent": 85,
+      "lowest_price": 94905,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA12563_00/Jx7alRtiktgFixPOx1TF4HTyZMOHF2aYDOTA3TuaiSS7SgPQOPMHjJC5tILTzTL4.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
+    },
+    {
+      "id": "EP4356-PPSA05760_00-MOTOGP22FULLGAME",
+      "name": "MotoGP™22 PS4 & PS5 (Simplified Chinese, English, Thai, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 71428,
+      "discounted_price_display": "Rp 71,428",
+      "discount_percent": 85,
+      "lowest_price": 71428,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2213/1KTkB4S2BJQlNaYunBh0Xvd6.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA05760_00-MOTOGP22FULLGAME"
+    },
+    {
+      "id": "EP4356-CUSA17832_00-ASIA000000000000",
+      "name": "MotoGP™20 (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 309690,
+      "base_price_display": "Rp 309,690",
+      "discounted_price": 46453,
+      "discounted_price_display": "Rp 46,453",
+      "discount_percent": 85,
+      "lowest_price": 46453,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/3015/oRAU9eW7pR4O4s9nwKGCIeol.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA17832_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0700-CUSA06014_00-DEFINITIVE000000",
+      "name": "TEKKEN 7 - Definitive Edition (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1530690,
+      "base_price_display": "Rp 1,530,690",
+      "discounted_price": 244910,
+      "discounted_price_display": "Rp 244,910",
+      "discount_percent": 84,
+      "lowest_price": 244910,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/0908/v2Q21ztTD1pR9Z3htx7QxT4B.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06014_00-DEFINITIVE000000"
+    },
+    {
+      "id": "JP0700-CUSA02631_00-JOJOEOH000000000",
+      "name": "JOJO'S BIZARRE ADVENTURE : Eyes of Heaven(PS4®) (Japanese Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 142080,
+      "discounted_price_display": "Rp 142,080",
+      "discount_percent": 84,
+      "lowest_price": 142080,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/JP0700/CUSA02631_00/ATx16wXwLZE5UUnSCZaP1zf5FPQLRVOP1euXv2S0ixlPl7eGZhdkCLo8Fnmxoaup.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0700-CUSA02631_00-JOJOEOH000000000"
     }
   ],
   "all_time_lows": [
     {
-      "id": "EP5205-CUSA17784_00-TSCSH789BUNDLE00",
-      "name": "Sherlock Holmes - Absolute Deduction bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
+      "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4",
         "PS5"
       ],
-      "base_price": 1885890,
-      "base_price_display": "Rp 1,885,890",
-      "discounted_price": 150871,
-      "discounted_price_display": "Rp 150,871",
-      "discount_percent": 92,
-      "lowest_price": 150871,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0407/sgseCRuxNUkCdKPPCvayTPJW.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-CUSA17784_00-TSCSH789BUNDLE00"
-    },
-    {
-      "id": "EP4062-PPSA03099_00-DISAGA000000SIEE",
-      "name": "Dead Island - Series Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 1419690,
-      "base_price_display": "Rp 1,419,690",
-      "discounted_price": 141969,
-      "discounted_price_display": "Rp 141,969",
+      "base_price": 1098900,
+      "base_price_display": "Rp 1,098,900",
+      "discounted_price": 109890,
+      "discounted_price_display": "Rp 109,890",
       "discount_percent": 90,
-      "lowest_price": 141969,
+      "lowest_price": 109890,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0715/afa24d6f7d2335c2072469d00aba818dfcd9f457206c49ed.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA03099_00-DISAGA000000SIEE"
-    },
-    {
-      "id": "EP0700-CUSA10246_00-ASIACODEVEINDX00",
-      "name": "CODE VEIN DELUXE EDITION (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1142190,
-      "base_price_display": "Rp 1,142,190",
-      "discounted_price": 114219,
-      "discounted_price_display": "Rp 114,219",
-      "discount_percent": 90,
-      "lowest_price": 114219,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2919/163X7w87V0fD5okYWNBgyQDV.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA10246_00-ASIACODEVEINDX00"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
     },
     {
       "id": "UP0006-CUSA15081_00-ASIA000000000001",
@@ -396,22 +361,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2915/aUUKe9ufdkY0V8WlUbwK7RnO.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000001"
-    },
-    {
-      "id": "EP4356-CUSA10100_00-ASIA000000000001",
-      "name": "RIDE 3 - Gold Edition (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 920190,
-      "base_price_display": "Rp 920,190",
-      "discounted_price": 92019,
-      "discounted_price_display": "Rp 92,019",
-      "discount_percent": 90,
-      "lowest_price": 92019,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000001"
     },
     {
       "id": "HP1018-CUSA09881_00-SHOWTIME00000000",
@@ -464,41 +413,24 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0283-PPSA04340_00-6295996030780486"
     },
     {
-      "id": "EP4356-PPSA08592_00-SUPERCROSS6FGAME",
-      "name": "Monster Energy Supercross - The Official Videogame 6 PS4 & PS5 (English)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
-      "discount_percent": 90,
-      "lowest_price": 77589,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1716/TlQuq99UF27VuYJMDdqBWpst.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA08592_00-SUPERCROSS6FGAME"
-    },
-    {
-      "id": "EP4321-CUSA14619_00-1159737969385308",
-      "name": "Sniper Ghost Warrior Contracts Full Arsenal Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "EP0700-CUSA14054_00-ASIAFULLGAME0000",
+      "name": "ONE PIECE World Seeker (English, Japanese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 77589,
-      "discounted_price_display": "Rp 77,589",
+      "base_price": 754800,
+      "base_price_display": "Rp 754,800",
+      "discounted_price": 75480,
+      "discounted_price_display": "Rp 75,480",
       "discount_percent": 90,
-      "lowest_price": 77589,
+      "lowest_price": 75480,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1910/5m5dEbVwpWP7b6UjIEurWPcb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-1159737969385308"
+      "cover_url": "https://image.api.playstation.com/cdn/EP0700/CUSA14054_00/CeQLVbEMQgppqRIz9iNPtdIY9wxhrSZJTZ5Z9bQGRhZDohZ4MsRrqHwRz37WlQkr.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA14054_00-ASIAFULLGAME0000"
     },
     {
-      "id": "EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
-      "name": "Sherlock Holmes The Awakened PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "id": "UP2047-PPSA02395_00-821MEEGOLDEDGEN9",
+      "name": "Metro Exodus: Gold Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4",
         "PS5"
@@ -510,104 +442,40 @@
       "discount_percent": 90,
       "lowest_price": 64269,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP2047-PPSA02395_00-821MEEGOLDEDGEN9"
     },
     {
-      "id": "EP4321-CUSA14619_00-ASIAFULLGAME0000",
-      "name": "Sniper Ghost Warrior Contracts (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "id": "HP0700-CUSA11187_00-SET0000000000015",
+      "name": "Shadow of the Tomb Raider: Definitive Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 622710,
-      "base_price_display": "Rp 622,710",
-      "discounted_price": 62271,
-      "discounted_price_display": "Rp 62,271",
+      "base_price": 563880,
+      "base_price_display": "Rp 563,880",
+      "discounted_price": 56388,
+      "discounted_price_display": "Rp 56,388",
       "discount_percent": 90,
-      "lowest_price": 62271,
+      "lowest_price": 56388,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/cfn/11307lxpxwizVvSTKrPIz1ZjNtVL8KbdKcEoEL-Ln8ywd6HsvM3kSa1KtEkBJBCs0ps-muU3xXS7_NvmCS-buOfP8R4eULfH.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4321-CUSA14619_00-ASIAFULLGAME0000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0823/JMUrhnDCKHirq6XLl4KN9R2e.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP0700-CUSA11187_00-SET0000000000015"
     },
     {
-      "id": "EP0700-CUSA05033_00-ASIA000000000001",
-      "name": "Sword Art Online: Hollow Realization Deluxe Edition (English)",
+      "id": "UP0006-PPSA01716_00-COMPLETEEDITION0",
+      "name": "Need for Speed™ Unbound Ultimate Collection (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4"
+        "PS5"
       ],
-      "base_price": 553890,
-      "base_price_display": "Rp 553,890",
-      "discounted_price": 55389,
-      "discounted_price_display": "Rp 55,389",
-      "discount_percent": 90,
-      "lowest_price": 55389,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/2923/F7gKUBLubd4RuFFGDDGa3p22.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA05033_00-ASIA000000000001"
-    },
-    {
-      "id": "EP4356-CUSA10100_00-ASIA000000000000",
-      "name": "RIDE 3 (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10100_00-ASIA000000000000"
-    },
-    {
-      "id": "EP4062-CUSA14350_00-SRTTRDRDXGAME001",
-      "name": "Saints Row: The Third Remastered (English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 47619,
-      "discounted_price_display": "Rp 47,619",
-      "discount_percent": 90,
-      "lowest_price": 47619,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA14350_00-SRTTRDRDXGAME001"
-    },
-    {
-      "id": "EP4356-CUSA10585_00-ASIA000000000000",
-      "name": "MXGP PRO (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 30969,
-      "discounted_price_display": "Rp 30,969",
-      "discount_percent": 90,
-      "lowest_price": 30969,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA10585_00-ASIA000000000000"
-    },
-    {
-      "id": "EP0001-CUSA13885_00-ASIA000000000006",
-      "name": "Far Cry 5 Gold Edition + Far Cry New Dawn Deluxe Edition Bundle (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 1426350,
-      "base_price_display": "Rp 1,426,350",
-      "discounted_price": 213952,
-      "discounted_price_display": "Rp 213,952",
+      "base_price": 1330890,
+      "base_price_display": "Rp 1,330,890",
+      "discounted_price": 199633,
+      "discounted_price_display": "Rp 199,633",
       "discount_percent": 85,
-      "lowest_price": 213952,
+      "lowest_price": 199633,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0700/zTW7MntB0UTCEhIV6O3ITEtw.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA13885_00-ASIA000000000006"
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/5189b73892748dacb9a2e054ddbcb29f0bb482ddf09636c0.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-COMPLETEEDITION0"
     },
     {
       "id": "JP0082-PPSA08664_00-0978938405039882",
@@ -642,20 +510,150 @@
       "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0978938405039882"
     },
     {
-      "id": "EP4062-CUSA11741_00-ASIA000000000000",
-      "name": "Dakar 18 (English)",
+      "id": "EP0001-CUSA05625_00-ASIAPLACEHOLDER0",
+      "name": "Assassin's Creed Origins - Digital Deluxe Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
         "PS4"
       ],
-      "base_price": 1101120,
-      "base_price_display": "Rp 1,101,120",
-      "discounted_price": 165168,
-      "discounted_price_display": "Rp 165,168",
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 133200,
+      "discounted_price_display": "Rp 133,200",
       "discount_percent": 85,
-      "lowest_price": 165168,
+      "lowest_price": 133200,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/EP4062/CUSA11741_00/WnqssH0WRLItcgoOQEXGhXUKaHHQQMP0.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-CUSA11741_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAPLACEHOLDER0"
+    },
+    {
+      "id": "UP1018-PPSA07570_00-MKONE00000000000",
+      "name": "Mortal Kombat™ 1 (English)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 876900,
+      "base_price_display": "Rp 876,900",
+      "discounted_price": 131535,
+      "discounted_price_display": "Rp 131,535",
+      "discount_percent": 85,
+      "lowest_price": 131535,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
+    },
+    {
+      "id": "JP0082-PPSA08664_00-0783148264580163",
+      "name": "FINAL FANTASY VII REBIRTH (JP/EN ver) (English, Japanese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 809190,
+      "base_price_display": "Rp 809,190",
+      "discounted_price": 121378,
+      "discounted_price_display": "Rp 121,378",
+      "discount_percent": 85,
+      "lowest_price": 121378,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
+    },
+    {
+      "id": "JP0001-PPSA01594_00-MADSTANDARTED000",
+      "name": "Riders Republic PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 653790,
+      "base_price_display": "Rp 653,790",
+      "discounted_price": 98068,
+      "discounted_price_display": "Rp 98,068",
+      "discount_percent": 85,
+      "lowest_price": 98068,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
+    },
+    {
+      "id": "UP1018-CUSA12563_00-ASIA000000000000",
+      "name": "Scribblenauts Mega Pack (English Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 632700,
+      "base_price_display": "Rp 632,700",
+      "discounted_price": 94905,
+      "discounted_price_display": "Rp 94,905",
+      "discount_percent": 85,
+      "lowest_price": 94905,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA12563_00/Jx7alRtiktgFixPOx1TF4HTyZMOHF2aYDOTA3TuaiSS7SgPQOPMHjJC5tILTzTL4.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
+    },
+    {
+      "id": "EP4356-PPSA05760_00-MOTOGP22FULLGAME",
+      "name": "MotoGP™22 PS4 & PS5 (Simplified Chinese, English, Thai, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 71428,
+      "discounted_price_display": "Rp 71,428",
+      "discount_percent": 85,
+      "lowest_price": 71428,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2213/1KTkB4S2BJQlNaYunBh0Xvd6.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-PPSA05760_00-MOTOGP22FULLGAME"
+    },
+    {
+      "id": "EP4356-CUSA17832_00-ASIA000000000000",
+      "name": "MotoGP™20 (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 309690,
+      "base_price_display": "Rp 309,690",
+      "discounted_price": 46453,
+      "discounted_price_display": "Rp 46,453",
+      "discount_percent": 85,
+      "lowest_price": 46453,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/3015/oRAU9eW7pR4O4s9nwKGCIeol.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4356-CUSA17832_00-ASIA000000000000"
+    },
+    {
+      "id": "EP0700-CUSA06014_00-DEFINITIVE000000",
+      "name": "TEKKEN 7 - Definitive Edition (English)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1530690,
+      "base_price_display": "Rp 1,530,690",
+      "discounted_price": 244910,
+      "discounted_price_display": "Rp 244,910",
+      "discount_percent": 84,
+      "lowest_price": 244910,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/0908/v2Q21ztTD1pR9Z3htx7QxT4B.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06014_00-DEFINITIVE000000"
+    },
+    {
+      "id": "JP0700-CUSA02631_00-JOJOEOH000000000",
+      "name": "JOJO'S BIZARRE ADVENTURE : Eyes of Heaven(PS4®) (Japanese Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 888000,
+      "base_price_display": "Rp 888,000",
+      "discounted_price": 142080,
+      "discounted_price_display": "Rp 142,080",
+      "discount_percent": 84,
+      "lowest_price": 142080,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/cdn/JP0700/CUSA02631_00/ATx16wXwLZE5UUnSCZaP1zf5FPQLRVOP1euXv2S0ixlPl7eGZhdkCLo8Fnmxoaup.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0700-CUSA02631_00-JOJOEOH000000000"
     }
   ]
 }
