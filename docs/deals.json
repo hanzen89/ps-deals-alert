@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:14:10.211610+00:00",
+  "updated_at": "2026-12-23T06:48:47.578076+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -36,6 +36,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
     },
     {
+      "id": "UP3050-PPSA02261_00-DL2GAME0000000US",
+      "name": "Dying Light 2 Stay Human PS4&PS5 (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3115/420630164b84387c4355bacfe7fbd3a684716e703d573876.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP3050-PPSA02261_00-DL2GAME0000000US"
+    },
+    {
       "id": "UP1018-CUSA12824_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS4 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -68,6 +85,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4040-PPSA01949_00-CONTROLUEPS50000"
     },
     {
+      "id": "EP4040-CUSA11454_00-CONTROLUEBUNDLE0",
+      "name": "Control: Ultimate Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/1116/4FquGajrp1LiTYr2ujJNlVpb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4040-CUSA11454_00-CONTROLUEBUNDLE0"
+    },
+    {
       "id": "HP0700-CUSA11187_00-SET0000000000015",
       "name": "Shadow of the Tomb Raider: Definitive Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -82,6 +115,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0823/JMUrhnDCKHirq6XLl4KN9R2e.jpg",
       "store_url": "https://store.playstation.com/en-id/product/HP0700-CUSA11187_00-SET0000000000015"
+    },
+    {
+      "id": "UP0082-CUSA05794_00-ASIAOFTOMBRAIDER",
+      "name": "Rise of the Tomb Raider: 20 Year Celebration (Game)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 505050,
+      "base_price_display": "Rp 505,050",
+      "discounted_price": 50505,
+      "discounted_price_display": "Rp 50,505",
+      "discount_percent": 90,
+      "lowest_price": 50505,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1618/0PRx6kuqW0qRZmGhDV3tzEj3.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-CUSA05794_00-ASIAOFTOMBRAIDER"
     },
     {
       "id": "JP0001-PPSA01504_00-EDITIONCOMPLETE0",
@@ -131,6 +180,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
+    },
+    {
+      "id": "JP0001-PPSA01504_00-GAME000000000000",
+      "name": "Assassin's Creed Valhalla - Digital Standard Edition PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 831390,
+      "base_price_display": "Rp 831,390",
+      "discounted_price": 124708,
+      "discounted_price_display": "Rp 124,708",
+      "discount_percent": 85,
+      "lowest_price": 124708,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01504_00-GAME000000000000"
     },
     {
       "id": "JP0082-PPSA08664_00-0783148264580163",
@@ -198,8 +264,8 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
     },
     {
-      "id": "EP8936-CUSA20132_00-CAKEBASH00000001",
-      "name": "Cake Bash (Simplified Chinese, English, Korean, Japanese)",
+      "id": "EP0001-CUSA04294_00-ASIAST0000000000",
+      "name": "Watch Dogs 2 - Digital Standard Edition PlayStation®Hits (Simplified Chinese, English, Korean)",
       "platforms": [
         "PS4"
       ],
@@ -210,8 +276,40 @@
       "discount_percent": 85,
       "lowest_price": 46453,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202008/2715/fnFAvJrvGw6hmiSJiQqMZDkh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP8936-CUSA20132_00-CAKEBASH00000001"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
+    },
+    {
+      "id": "JP0082-PPSA01637_00-5827003902180177",
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 115684,
+      "discounted_price_display": "Rp 115,684",
+      "discount_percent": 82,
+      "lowest_price": 115684,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
+    },
+    {
+      "id": "JP0082-CUSA07052_00-FFVIIREMAKE00000",
+      "name": "FINAL FANTASY VII REMAKE (English/Japanese Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 85714,
+      "discounted_price_display": "Rp 85,714",
+      "discount_percent": 82,
+      "lowest_price": 85714,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0723/vDLeyNzrJdGwabFlEo44GkEZ.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-CUSA07052_00-FFVIIREMAKE00000"
     },
     {
       "id": "UP0006-CUSA07995_00-ASIAPLACEHOLDER0",
@@ -228,105 +326,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA07995_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "JP0001-PPSA02840_00-THECREWORL000000",
-      "name": "The Crew Motorfest Cross-Gen Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 976000,
-      "base_price_display": "Rp 976,000",
-      "discounted_price": 195200,
-      "discounted_price_display": "Rp 195,200",
-      "discount_percent": 80,
-      "lowest_price": 195200,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2217/a4c27a1ff10c6c071d660d212f3ccd623d3f386e939027a9.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA02840_00-THECREWORL000000"
-    },
-    {
-      "id": "EP4133-PPSA02371_00-EVILWESTGAME0000",
-      "name": "Evil West (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 920190,
-      "base_price_display": "Rp 920,190",
-      "discounted_price": 184038,
-      "discounted_price_display": "Rp 184,038",
-      "discount_percent": 80,
-      "lowest_price": 184038,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202112/1000/L9QBPtJzks52QblFqdBNm1K6.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4133-PPSA02371_00-EVILWESTGAME0000"
-    },
-    {
-      "id": "HP5980-PPSA02476_00-TERMINATORPS5VER",
-      "name": "Terminator: Resistance Enhanced (Simplified Chinese, English, Japanese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 864690,
-      "base_price_display": "Rp 864,690",
-      "discounted_price": 172938,
-      "discounted_price_display": "Rp 172,938",
-      "discount_percent": 80,
-      "lowest_price": 172938,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/yqnBj8fLElHHcKE91DfXVkx9.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP5980-PPSA02476_00-TERMINATORPS5VER"
-    },
-    {
-      "id": "HP1003-CUSA09983_00-ASIAPLACEHOLDER0",
-      "name": "The Elder Scrolls V: Skyrim® VR (English/Chinese Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 155178,
-      "discounted_price_display": "Rp 155,178",
-      "discount_percent": 80,
-      "lowest_price": 155178,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/R4qbqdgSWrINuKWXilTkuLPq.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1003-CUSA09983_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "UP0006-PPSA02342_00-ITTAKESTWORETAIL",
-      "name": "It Takes Two PS4™ & PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 623820,
-      "base_price_display": "Rp 623,820",
-      "discounted_price": 124764,
-      "discounted_price_display": "Rp 124,764",
-      "discount_percent": 80,
-      "lowest_price": 124764,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA02342_00-ITTAKESTWORETAIL"
-    },
-    {
-      "id": "EP0700-CUSA06014_00-ASIAPLACEHOLDER0",
-      "name": "TEKKEN 7 (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 610500,
-      "base_price_display": "Rp 610,500",
-      "discounted_price": 122100,
-      "discounted_price_display": "Rp 122,100",
-      "discount_percent": 80,
-      "lowest_price": 122100,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zAWbcWQcCma0UuZ8hz5swYMp.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06014_00-ASIAPLACEHOLDER0"
     }
   ],
   "all_time_lows": [
@@ -363,6 +362,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
     },
     {
+      "id": "UP3050-PPSA02261_00-DL2GAME0000000US",
+      "name": "Dying Light 2 Stay Human PS4&PS5 (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 92019,
+      "discounted_price_display": "Rp 92,019",
+      "discount_percent": 90,
+      "lowest_price": 92019,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3115/420630164b84387c4355bacfe7fbd3a684716e703d573876.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP3050-PPSA02261_00-DL2GAME0000000US"
+    },
+    {
       "id": "UP1018-CUSA12824_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS4 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -395,6 +411,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP4040-PPSA01949_00-CONTROLUEPS50000"
     },
     {
+      "id": "EP4040-CUSA11454_00-CONTROLUEBUNDLE0",
+      "name": "Control: Ultimate Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 64269,
+      "discounted_price_display": "Rp 64,269",
+      "discount_percent": 90,
+      "lowest_price": 64269,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/1116/4FquGajrp1LiTYr2ujJNlVpb.png",
+      "store_url": "https://store.playstation.com/en-id/product/EP4040-CUSA11454_00-CONTROLUEBUNDLE0"
+    },
+    {
       "id": "HP0700-CUSA11187_00-SET0000000000015",
       "name": "Shadow of the Tomb Raider: Definitive Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -409,6 +441,22 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0823/JMUrhnDCKHirq6XLl4KN9R2e.jpg",
       "store_url": "https://store.playstation.com/en-id/product/HP0700-CUSA11187_00-SET0000000000015"
+    },
+    {
+      "id": "UP0082-CUSA05794_00-ASIAOFTOMBRAIDER",
+      "name": "Rise of the Tomb Raider: 20 Year Celebration (Game)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 505050,
+      "base_price_display": "Rp 505,050",
+      "discounted_price": 50505,
+      "discounted_price_display": "Rp 50,505",
+      "discount_percent": 90,
+      "lowest_price": 50505,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1618/0PRx6kuqW0qRZmGhDV3tzEj3.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-CUSA05794_00-ASIAOFTOMBRAIDER"
     },
     {
       "id": "JP0001-PPSA01504_00-EDITIONCOMPLETE0",
@@ -458,6 +506,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA07570_00-MKONE00000000000"
+    },
+    {
+      "id": "JP0001-PPSA01504_00-GAME000000000000",
+      "name": "Assassin's Creed Valhalla - Digital Standard Edition PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 831390,
+      "base_price_display": "Rp 831,390",
+      "discounted_price": 124708,
+      "discounted_price_display": "Rp 124,708",
+      "discount_percent": 85,
+      "lowest_price": 124708,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01504_00-GAME000000000000"
     },
     {
       "id": "JP0082-PPSA08664_00-0783148264580163",
@@ -525,8 +590,8 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
     },
     {
-      "id": "EP8936-CUSA20132_00-CAKEBASH00000001",
-      "name": "Cake Bash (Simplified Chinese, English, Korean, Japanese)",
+      "id": "EP0001-CUSA04294_00-ASIAST0000000000",
+      "name": "Watch Dogs 2 - Digital Standard Edition PlayStation®Hits (Simplified Chinese, English, Korean)",
       "platforms": [
         "PS4"
       ],
@@ -537,8 +602,40 @@
       "discount_percent": 85,
       "lowest_price": 46453,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202008/2715/fnFAvJrvGw6hmiSJiQqMZDkh.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP8936-CUSA20132_00-CAKEBASH00000001"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
+    },
+    {
+      "id": "JP0082-PPSA01637_00-5827003902180177",
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 115684,
+      "discounted_price_display": "Rp 115,684",
+      "discount_percent": 82,
+      "lowest_price": 115684,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
+    },
+    {
+      "id": "JP0082-CUSA07052_00-FFVIIREMAKE00000",
+      "name": "FINAL FANTASY VII REMAKE (English/Japanese Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 476190,
+      "base_price_display": "Rp 476,190",
+      "discounted_price": 85714,
+      "discounted_price_display": "Rp 85,714",
+      "discount_percent": 82,
+      "lowest_price": 85714,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0723/vDLeyNzrJdGwabFlEo44GkEZ.png",
+      "store_url": "https://store.playstation.com/en-id/product/JP0082-CUSA07052_00-FFVIIREMAKE00000"
     },
     {
       "id": "UP0006-CUSA07995_00-ASIAPLACEHOLDER0",
@@ -555,105 +652,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA07995_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "JP0001-PPSA02840_00-THECREWORL000000",
-      "name": "The Crew Motorfest Cross-Gen Bundle (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 976000,
-      "base_price_display": "Rp 976,000",
-      "discounted_price": 195200,
-      "discounted_price_display": "Rp 195,200",
-      "discount_percent": 80,
-      "lowest_price": 195200,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2217/a4c27a1ff10c6c071d660d212f3ccd623d3f386e939027a9.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA02840_00-THECREWORL000000"
-    },
-    {
-      "id": "EP4133-PPSA02371_00-EVILWESTGAME0000",
-      "name": "Evil West (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 920190,
-      "base_price_display": "Rp 920,190",
-      "discounted_price": 184038,
-      "discounted_price_display": "Rp 184,038",
-      "discount_percent": 80,
-      "lowest_price": 184038,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202112/1000/L9QBPtJzks52QblFqdBNm1K6.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4133-PPSA02371_00-EVILWESTGAME0000"
-    },
-    {
-      "id": "HP5980-PPSA02476_00-TERMINATORPS5VER",
-      "name": "Terminator: Resistance Enhanced (Simplified Chinese, English, Japanese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 864690,
-      "base_price_display": "Rp 864,690",
-      "discounted_price": 172938,
-      "discounted_price_display": "Rp 172,938",
-      "discount_percent": 80,
-      "lowest_price": 172938,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/yqnBj8fLElHHcKE91DfXVkx9.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/HP5980-PPSA02476_00-TERMINATORPS5VER"
-    },
-    {
-      "id": "HP1003-CUSA09983_00-ASIAPLACEHOLDER0",
-      "name": "The Elder Scrolls V: Skyrim® VR (English/Chinese Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 775890,
-      "base_price_display": "Rp 775,890",
-      "discounted_price": 155178,
-      "discounted_price_display": "Rp 155,178",
-      "discount_percent": 80,
-      "lowest_price": 155178,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/R4qbqdgSWrINuKWXilTkuLPq.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP1003-CUSA09983_00-ASIAPLACEHOLDER0"
-    },
-    {
-      "id": "UP0006-PPSA02342_00-ITTAKESTWORETAIL",
-      "name": "It Takes Two PS4™ & PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 623820,
-      "base_price_display": "Rp 623,820",
-      "discounted_price": 124764,
-      "discounted_price_display": "Rp 124,764",
-      "discount_percent": 80,
-      "lowest_price": 124764,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA02342_00-ITTAKESTWORETAIL"
-    },
-    {
-      "id": "EP0700-CUSA06014_00-ASIAPLACEHOLDER0",
-      "name": "TEKKEN 7 (English)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 610500,
-      "base_price_display": "Rp 610,500",
-      "discounted_price": 122100,
-      "discounted_price_display": "Rp 122,100",
-      "discount_percent": 80,
-      "lowest_price": 122100,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zAWbcWQcCma0UuZ8hz5swYMp.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06014_00-ASIAPLACEHOLDER0"
     }
   ]
 }
