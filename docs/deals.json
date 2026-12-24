@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:48:47.578076+00:00",
+  "updated_at": "2026-12-24T06:56:54.190360+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -20,6 +20,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA02621_00-MMSLEGENDARY0000"
     },
     {
+      "id": "UP0006-CUSA15081_00-ASIA000000000002",
+      "name": "Need for Speed™ Heat Deluxe Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1119990,
+      "base_price_display": "Rp 1,119,990",
+      "discounted_price": 111999,
+      "discounted_price_display": "Rp 111,999",
+      "discount_percent": 90,
+      "lowest_price": 111999,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/wztiER7QJkPLq49CG5j5PqZM.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000002"
+    },
+    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -69,6 +85,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12824_00-HOGWARTSLEGACY01"
     },
     {
+      "id": "HP1018-PPSA01866_00-LEGOSWTSS0000000",
+      "name": "LEGO® Star Wars™: The Skywalker Saga PS4 & PS5 (English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/huLsTFyulvj2fC0nbRaVUChw.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
+    },
+    {
       "id": "UP4040-PPSA01949_00-CONTROLUEPS50000",
       "name": "CONTROL Ultimate Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -83,22 +116,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0615/3UWZHE8qN0kgnF6o74Ts4AC4.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP4040-PPSA01949_00-CONTROLUEPS50000"
-    },
-    {
-      "id": "EP4040-CUSA11454_00-CONTROLUEBUNDLE0",
-      "name": "Control: Ultimate Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/1116/4FquGajrp1LiTYr2ujJNlVpb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4040-CUSA11454_00-CONTROLUEBUNDLE0"
     },
     {
       "id": "HP0700-CUSA11187_00-SET0000000000015",
@@ -280,6 +297,23 @@
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
     },
     {
+      "id": "HP0102-PPSA08038_00-SBSET00000000000",
+      "name": "Monster Hunter Rise + Sunbreak (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 922410,
+      "base_price_display": "Rp 922,410",
+      "discounted_price": 147585,
+      "discounted_price_display": "Rp 147,585",
+      "discount_percent": 84,
+      "lowest_price": 147585,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
+    },
+    {
       "id": "JP0082-PPSA01637_00-5827003902180177",
       "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
       "platforms": [
@@ -294,38 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
-    },
-    {
-      "id": "JP0082-CUSA07052_00-FFVIIREMAKE00000",
-      "name": "FINAL FANTASY VII REMAKE (English/Japanese Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 85714,
-      "discounted_price_display": "Rp 85,714",
-      "discount_percent": 82,
-      "lowest_price": 85714,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0723/vDLeyNzrJdGwabFlEo44GkEZ.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-CUSA07052_00-FFVIIREMAKE00000"
-    },
-    {
-      "id": "UP0006-CUSA07995_00-ASIAPLACEHOLDER0",
-      "name": "A Way Out (English Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 379620,
-      "base_price_display": "Rp 379,620",
-      "discounted_price": 68331,
-      "discounted_price_display": "Rp 68,331",
-      "discount_percent": 82,
-      "lowest_price": 68331,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA07995_00-ASIAPLACEHOLDER0"
     }
   ],
   "all_time_lows": [
@@ -346,6 +348,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA02621_00-MMSLEGENDARY0000"
     },
     {
+      "id": "UP0006-CUSA15081_00-ASIA000000000002",
+      "name": "Need for Speed™ Heat Deluxe Edition (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 1119990,
+      "base_price_display": "Rp 1,119,990",
+      "discounted_price": 111999,
+      "discounted_price_display": "Rp 111,999",
+      "discount_percent": 90,
+      "lowest_price": 111999,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/wztiER7QJkPLq49CG5j5PqZM.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA15081_00-ASIA000000000002"
+    },
+    {
       "id": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
       "name": "Hogwarts Legacy PS5 Version (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -395,6 +413,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12824_00-HOGWARTSLEGACY01"
     },
     {
+      "id": "HP1018-PPSA01866_00-LEGOSWTSS0000000",
+      "name": "LEGO® Star Wars™: The Skywalker Saga PS4 & PS5 (English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 897990,
+      "base_price_display": "Rp 897,990",
+      "discounted_price": 89799,
+      "discounted_price_display": "Rp 89,799",
+      "discount_percent": 90,
+      "lowest_price": 89799,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/huLsTFyulvj2fC0nbRaVUChw.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSS0000000"
+    },
+    {
       "id": "UP4040-PPSA01949_00-CONTROLUEPS50000",
       "name": "CONTROL Ultimate Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -409,22 +444,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0615/3UWZHE8qN0kgnF6o74Ts4AC4.jpg",
       "store_url": "https://store.playstation.com/en-id/product/UP4040-PPSA01949_00-CONTROLUEPS50000"
-    },
-    {
-      "id": "EP4040-CUSA11454_00-CONTROLUEBUNDLE0",
-      "name": "Control: Ultimate Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 64269,
-      "discounted_price_display": "Rp 64,269",
-      "discount_percent": 90,
-      "lowest_price": 64269,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/1116/4FquGajrp1LiTYr2ujJNlVpb.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP4040-CUSA11454_00-CONTROLUEBUNDLE0"
     },
     {
       "id": "HP0700-CUSA11187_00-SET0000000000015",
@@ -606,6 +625,23 @@
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
     },
     {
+      "id": "HP0102-PPSA08038_00-SBSET00000000000",
+      "name": "Monster Hunter Rise + Sunbreak (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 922410,
+      "base_price_display": "Rp 922,410",
+      "discounted_price": 147585,
+      "discounted_price_display": "Rp 147,585",
+      "discount_percent": 84,
+      "lowest_price": 147585,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
+    },
+    {
       "id": "JP0082-PPSA01637_00-5827003902180177",
       "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
       "platforms": [
@@ -620,38 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
-    },
-    {
-      "id": "JP0082-CUSA07052_00-FFVIIREMAKE00000",
-      "name": "FINAL FANTASY VII REMAKE (English/Japanese Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 476190,
-      "base_price_display": "Rp 476,190",
-      "discounted_price": 85714,
-      "discounted_price_display": "Rp 85,714",
-      "discount_percent": 82,
-      "lowest_price": 85714,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0723/vDLeyNzrJdGwabFlEo44GkEZ.png",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-CUSA07052_00-FFVIIREMAKE00000"
-    },
-    {
-      "id": "UP0006-CUSA07995_00-ASIAPLACEHOLDER0",
-      "name": "A Way Out (English Ver.)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 379620,
-      "base_price_display": "Rp 379,620",
-      "discounted_price": 68331,
-      "discounted_price_display": "Rp 68,331",
-      "discount_percent": 82,
-      "lowest_price": 68331,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP0006-CUSA07995_00-ASIAPLACEHOLDER0"
     }
   ]
 }
