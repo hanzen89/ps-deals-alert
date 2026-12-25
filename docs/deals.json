@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:56:54.190360+00:00",
+  "updated_at": "2026-12-25T07:17:19.009149+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -265,20 +265,21 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     },
     {
-      "id": "UP1018-CUSA12563_00-ASIA000000000000",
-      "name": "Scribblenauts Mega Pack (English Ver.)",
+      "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
+      "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4"
+        "PS4",
+        "PS5"
       ],
-      "base_price": 632700,
-      "base_price_display": "Rp 632,700",
-      "discounted_price": 94905,
-      "discounted_price_display": "Rp 94,905",
+      "base_price": 560000,
+      "base_price_display": "Rp 560,000",
+      "discounted_price": 84000,
+      "discounted_price_display": "Rp 84,000",
       "discount_percent": 85,
-      "lowest_price": 94905,
+      "lowest_price": 84000,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA12563_00/Jx7alRtiktgFixPOx1TF4HTyZMOHF2aYDOTA3TuaiSS7SgPQOPMHjJC5tILTzTL4.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
     },
     {
       "id": "EP0001-CUSA04294_00-ASIAST0000000000",
@@ -593,20 +594,21 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     },
     {
-      "id": "UP1018-CUSA12563_00-ASIA000000000000",
-      "name": "Scribblenauts Mega Pack (English Ver.)",
+      "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
+      "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
-        "PS4"
+        "PS4",
+        "PS5"
       ],
-      "base_price": 632700,
-      "base_price_display": "Rp 632,700",
-      "discounted_price": 94905,
-      "discounted_price_display": "Rp 94,905",
+      "base_price": 560000,
+      "base_price_display": "Rp 560,000",
+      "discounted_price": 84000,
+      "discounted_price_display": "Rp 84,000",
       "discount_percent": 85,
-      "lowest_price": 94905,
+      "lowest_price": 84000,
       "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/cdn/UP1018/CUSA12563_00/Jx7alRtiktgFixPOx1TF4HTyZMOHF2aYDOTA3TuaiSS7SgPQOPMHjJC5tILTzTL4.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1018-CUSA12563_00-ASIA000000000000"
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
     },
     {
       "id": "EP0001-CUSA04294_00-ASIAST0000000000",
