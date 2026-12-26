@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:17:19.009149+00:00",
+  "updated_at": "2026-12-26T06:54:50.297533+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -167,6 +167,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01504_00-EDITIONCOMPLETE0"
     },
     {
+      "id": "UP0006-PPSA01716_00-COMPLETEEDITION0",
+      "name": "Need for Speed™ Unbound Ultimate Collection (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1330890,
+      "base_price_display": "Rp 1,330,890",
+      "discounted_price": 199633,
+      "discounted_price_display": "Rp 199,633",
+      "discount_percent": 85,
+      "lowest_price": 199633,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/5189b73892748dacb9a2e054ddbcb29f0bb482ddf09636c0.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-COMPLETEEDITION0"
+    },
+    {
       "id": "UP0006-PPSA07783_00-APPLEJACKGAME000",
       "name": "STAR WARS Jedi: Survivor™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -313,22 +329,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
-    },
-    {
-      "id": "JP0082-PPSA01637_00-5827003902180177",
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 115684,
-      "discounted_price_display": "Rp 115,684",
-      "discount_percent": 82,
-      "lowest_price": 115684,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
     }
   ],
   "all_time_lows": [
@@ -496,6 +496,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01504_00-EDITIONCOMPLETE0"
     },
     {
+      "id": "UP0006-PPSA01716_00-COMPLETEEDITION0",
+      "name": "Need for Speed™ Unbound Ultimate Collection (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 1330890,
+      "base_price_display": "Rp 1,330,890",
+      "discounted_price": 199633,
+      "discounted_price_display": "Rp 199,633",
+      "discount_percent": 85,
+      "lowest_price": 199633,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/5189b73892748dacb9a2e054ddbcb29f0bb482ddf09636c0.png",
+      "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA01716_00-COMPLETEEDITION0"
+    },
+    {
       "id": "UP0006-PPSA07783_00-APPLEJACKGAME000",
       "name": "STAR WARS Jedi: Survivor™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -642,22 +658,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
       "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
-    },
-    {
-      "id": "JP0082-PPSA01637_00-5827003902180177",
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE (Japanese/English Version) (English, Japanese)",
-      "platforms": [
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 115684,
-      "discounted_price_display": "Rp 115,684",
-      "discount_percent": 82,
-      "lowest_price": 115684,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/NF3gnTCeqXS2yqehtTQBYkOO.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA01637_00-5827003902180177"
     }
   ]
 }
