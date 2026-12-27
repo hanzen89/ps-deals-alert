@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:54:50.297533+00:00",
+  "updated_at": "2026-12-27T06:46:59.517845+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -150,6 +150,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0082-CUSA05794_00-ASIAOFTOMBRAIDER"
     },
     {
+      "id": "HP0082-CUSA00302_00-000000TOMBRAIDER",
+      "name": "TOMB RAIDER DEFINITIVE EDITION full game (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 331890,
+      "base_price_display": "Rp 331,890",
+      "discounted_price": 33189,
+      "discounted_price_display": "Rp 33,189",
+      "discount_percent": 90,
+      "lowest_price": 33189,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/an2D6Z90tsMk8TLHYCcMvbqc.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-CUSA00302_00-000000TOMBRAIDER"
+    },
+    {
       "id": "JP0001-PPSA01504_00-EDITIONCOMPLETE0",
       "name": "Assassin's Creed Valhalla - Complete Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -312,23 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
-    },
-    {
-      "id": "HP0102-PPSA08038_00-SBSET00000000000",
-      "name": "Monster Hunter Rise + Sunbreak (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 922410,
-      "base_price_display": "Rp 922,410",
-      "discounted_price": 147585,
-      "discounted_price_display": "Rp 147,585",
-      "discount_percent": 84,
-      "lowest_price": 147585,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
     }
   ],
   "all_time_lows": [
@@ -479,6 +478,22 @@
       "store_url": "https://store.playstation.com/en-id/product/UP0082-CUSA05794_00-ASIAOFTOMBRAIDER"
     },
     {
+      "id": "HP0082-CUSA00302_00-000000TOMBRAIDER",
+      "name": "TOMB RAIDER DEFINITIVE EDITION full game (English/Chinese/Korean Ver.)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 331890,
+      "base_price_display": "Rp 331,890",
+      "discounted_price": 33189,
+      "discounted_price_display": "Rp 33,189",
+      "discount_percent": 90,
+      "lowest_price": 33189,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/an2D6Z90tsMk8TLHYCcMvbqc.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-CUSA00302_00-000000TOMBRAIDER"
+    },
+    {
       "id": "JP0001-PPSA01504_00-EDITIONCOMPLETE0",
       "name": "Assassin's Creed Valhalla - Complete Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -641,23 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
-    },
-    {
-      "id": "HP0102-PPSA08038_00-SBSET00000000000",
-      "name": "Monster Hunter Rise + Sunbreak (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 922410,
-      "base_price_display": "Rp 922,410",
-      "discounted_price": 147585,
-      "discounted_price_display": "Rp 147,585",
-      "discount_percent": 84,
-      "lowest_price": 147585,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/535690d69a153832fda95b51d0988c64562b165448754e7a.png",
-      "store_url": "https://store.playstation.com/en-id/product/HP0102-PPSA08038_00-SBSET00000000000"
     }
   ]
 }
