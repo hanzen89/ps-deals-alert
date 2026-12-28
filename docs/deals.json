@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:46:59.517845+00:00",
+  "updated_at": "2026-12-28T07:38:35.262561+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -297,6 +297,23 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     },
     {
+      "id": "EP4062-PPSA28784_00-0262533748719750",
+      "name": "Kingdom Come: Deliverance - Royal Edition (Simplified Chinese, English, Korean, Japanese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 96403,
+      "discounted_price_display": "Rp 96,403",
+      "discount_percent": 85,
+      "lowest_price": 96403,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0313/ed12e9904e1595c923337b1a43bc57413ac8cd556ac0eb31.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA28784_00-0262533748719750"
+    },
+    {
       "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
       "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -312,22 +329,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
-    },
-    {
-      "id": "EP0001-CUSA04294_00-ASIAST0000000000",
-      "name": "Watch Dogs 2 - Digital Standard Edition PlayStation®Hits (Simplified Chinese, English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 46453,
-      "discounted_price_display": "Rp 46,453",
-      "discount_percent": 85,
-      "lowest_price": 46453,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
     }
   ],
   "all_time_lows": [
@@ -625,6 +626,23 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     },
     {
+      "id": "EP4062-PPSA28784_00-0262533748719750",
+      "name": "Kingdom Come: Deliverance - Royal Edition (Simplified Chinese, English, Korean, Japanese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 642690,
+      "base_price_display": "Rp 642,690",
+      "discounted_price": 96403,
+      "discounted_price_display": "Rp 96,403",
+      "discount_percent": 85,
+      "lowest_price": 96403,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0313/ed12e9904e1595c923337b1a43bc57413ac8cd556ac0eb31.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA28784_00-0262533748719750"
+    },
+    {
       "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
       "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
       "platforms": [
@@ -640,22 +658,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
-    },
-    {
-      "id": "EP0001-CUSA04294_00-ASIAST0000000000",
-      "name": "Watch Dogs 2 - Digital Standard Edition PlayStation®Hits (Simplified Chinese, English, Korean)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 309690,
-      "base_price_display": "Rp 309,690",
-      "discounted_price": 46453,
-      "discounted_price_display": "Rp 46,453",
-      "discount_percent": 85,
-      "lowest_price": 46453,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA04294_00-ASIAST0000000000"
     }
   ]
 }
