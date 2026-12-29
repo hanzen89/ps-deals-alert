@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:38:35.262561+00:00",
+  "updated_at": "2026-12-29T07:50:32.921882+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -20,6 +20,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA02621_00-MMSLEGENDARY0000"
     },
     {
+      "id": "HP1018-PPSA01866_00-LEGOSWTSSGE00000",
+      "name": "LEGO® Star Wars™: The Skywalker Saga Galactic Edition (English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1253190,
+      "base_price_display": "Rp 1,253,190",
+      "discounted_price": 125319,
+      "discounted_price_display": "Rp 125,319",
+      "discount_percent": 90,
+      "lowest_price": 125319,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/Z8k6gplRa9RaMoenEPbmi0R5.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSSGE00000"
+    },
+    {
       "id": "UP0006-CUSA15081_00-ASIA000000000002",
       "name": "Need for Speed™ Heat Deluxe Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -264,6 +281,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
     },
     {
+      "id": "HP0082-PPSA08670_00-0783148264580163",
+      "name": "FINAL FANTASY VII REBIRTH (TC/SC/KR ver) (Simplified Chinese, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 809190,
+      "base_price_display": "Rp 809,190",
+      "discounted_price": 121378,
+      "discounted_price_display": "Rp 121,378",
+      "discount_percent": 85,
+      "lowest_price": 121378,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0783148264580163"
+    },
+    {
       "id": "EP0700-CUSA06210_00-ASIATOUNS4RTB000",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 Road to Boruto (English)",
       "platforms": [
@@ -295,40 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
-    },
-    {
-      "id": "EP4062-PPSA28784_00-0262533748719750",
-      "name": "Kingdom Come: Deliverance - Royal Edition (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 96403,
-      "discounted_price_display": "Rp 96,403",
-      "discount_percent": 85,
-      "lowest_price": 96403,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0313/ed12e9904e1595c923337b1a43bc57413ac8cd556ac0eb31.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA28784_00-0262533748719750"
-    },
-    {
-      "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
-      "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 560000,
-      "base_price_display": "Rp 560,000",
-      "discounted_price": 84000,
-      "discounted_price_display": "Rp 84,000",
-      "discount_percent": 85,
-      "lowest_price": 84000,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
     }
   ],
   "all_time_lows": [
@@ -349,6 +348,23 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA02621_00-MMSLEGENDARY0000"
     },
     {
+      "id": "HP1018-PPSA01866_00-LEGOSWTSSGE00000",
+      "name": "LEGO® Star Wars™: The Skywalker Saga Galactic Edition (English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 1253190,
+      "base_price_display": "Rp 1,253,190",
+      "discounted_price": 125319,
+      "discounted_price_display": "Rp 125,319",
+      "discount_percent": 90,
+      "lowest_price": 125319,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/Z8k6gplRa9RaMoenEPbmi0R5.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP1018-PPSA01866_00-LEGOSWTSSGE00000"
+    },
+    {
       "id": "UP0006-CUSA15081_00-ASIA000000000002",
       "name": "Need for Speed™ Heat Deluxe Edition (English/Chinese/Korean Ver.)",
       "platforms": [
@@ -593,6 +609,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
     },
     {
+      "id": "HP0082-PPSA08670_00-0783148264580163",
+      "name": "FINAL FANTASY VII REBIRTH (TC/SC/KR ver) (Simplified Chinese, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS5"
+      ],
+      "base_price": 809190,
+      "base_price_display": "Rp 809,190",
+      "discounted_price": 121378,
+      "discounted_price_display": "Rp 121,378",
+      "discount_percent": 85,
+      "lowest_price": 121378,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png",
+      "store_url": "https://store.playstation.com/en-id/product/HP0082-PPSA08670_00-0783148264580163"
+    },
+    {
       "id": "EP0700-CUSA06210_00-ASIATOUNS4RTB000",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 Road to Boruto (English)",
       "platforms": [
@@ -624,40 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
       "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
-    },
-    {
-      "id": "EP4062-PPSA28784_00-0262533748719750",
-      "name": "Kingdom Come: Deliverance - Royal Edition (Simplified Chinese, English, Korean, Japanese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 642690,
-      "base_price_display": "Rp 642,690",
-      "discounted_price": 96403,
-      "discounted_price_display": "Rp 96,403",
-      "discount_percent": 85,
-      "lowest_price": 96403,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0313/ed12e9904e1595c923337b1a43bc57413ac8cd556ac0eb31.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/EP4062-PPSA28784_00-0262533748719750"
-    },
-    {
-      "id": "UP1001-PPSA36393_00-MAFIA1DEPS500000",
-      "name": "Mafia: Definitive Edition for PS5® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 560000,
-      "base_price_display": "Rp 560,000",
-      "discounted_price": 84000,
-      "discounted_price_display": "Rp 84,000",
-      "discount_percent": 85,
-      "lowest_price": 84000,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
-      "store_url": "https://store.playstation.com/en-id/product/UP1001-PPSA36393_00-MAFIA1DEPS500000"
     }
   ]
 }
