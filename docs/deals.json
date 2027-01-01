@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:36:25.371019+00:00",
+  "updated_at": "2027-01-01T07:49:01.623929+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -67,22 +67,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
-    },
-    {
-      "id": "EP0006-CUSA19515_00-METR000000000000",
-      "name": "Mass Effect™ Legendary Edition (English, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 942390,
-      "base_price_display": "Rp 942,390",
-      "discounted_price": 94239,
-      "discounted_price_display": "Rp 94,239",
-      "discount_percent": 90,
-      "lowest_price": 94239,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0006-CUSA19515_00-METR000000000000"
     },
     {
       "id": "UP3050-PPSA02261_00-DL2GAME0000000US",
@@ -246,6 +230,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2814/24a5bc14faa8f69c74a9a8d7b729509841a1c9046bc9a7f3.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
+    },
+    {
+      "id": "UP0082-PPSA01748_00-DXM0000000000001",
+      "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 138028,
+      "discounted_price_display": "Rp 138,028",
+      "discount_percent": 85,
+      "lowest_price": 138028,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
     },
     {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
@@ -397,22 +398,6 @@
       "store_url": "https://store.playstation.com/en-id/product/UP1018-PPSA01593_00-HOGWARTSLEGACY01"
     },
     {
-      "id": "EP0006-CUSA19515_00-METR000000000000",
-      "name": "Mass Effect™ Legendary Edition (English, Japanese)",
-      "platforms": [
-        "PS4"
-      ],
-      "base_price": 942390,
-      "base_price_display": "Rp 942,390",
-      "discounted_price": 94239,
-      "discounted_price_display": "Rp 94,239",
-      "discount_percent": 90,
-      "lowest_price": 94239,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png",
-      "store_url": "https://store.playstation.com/en-id/product/EP0006-CUSA19515_00-METR000000000000"
-    },
-    {
       "id": "UP3050-PPSA02261_00-DL2GAME0000000US",
       "name": "Dying Light 2 Stay Human PS4&PS5 (Simplified Chinese, English, Korean, Traditional Chinese)",
       "platforms": [
@@ -574,6 +559,23 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2814/24a5bc14faa8f69c74a9a8d7b729509841a1c9046bc9a7f3.png",
       "store_url": "https://store.playstation.com/en-id/product/UP0006-PPSA07783_00-APPLEJACKGAME000"
+    },
+    {
+      "id": "UP0082-PPSA01748_00-DXM0000000000001",
+      "name": "Marvel's Guardians of the Galaxy PS4 & PS5 (English/Japanese Version) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "base_price": 920190,
+      "base_price_display": "Rp 920,190",
+      "discounted_price": 138028,
+      "discounted_price_display": "Rp 138,028",
+      "discount_percent": 85,
+      "lowest_price": 138028,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/UP0082-PPSA01748_00-DXM0000000000001"
     },
     {
       "id": "UP1018-PPSA07570_00-MKONE00000000000",
