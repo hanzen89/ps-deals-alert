@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:49:01.623929+00:00",
+  "updated_at": "2027-01-02T07:25:42.827590+00:00",
   "locale": "en-id",
   "total_scanned": 240,
   "top_discounts": [
@@ -298,6 +298,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
     },
     {
+      "id": "EP0001-CUSA05625_00-ASIAACEMPIRE0000",
+      "name": "Assassin's Creed Origins - Digital Standard Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 731490,
+      "base_price_display": "Rp 731,490",
+      "discounted_price": 109723,
+      "discounted_price_display": "Rp 109,723",
+      "discount_percent": 85,
+      "lowest_price": 109723,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
+    },
+    {
       "id": "EP0700-CUSA06210_00-ASIATOUNS4RTB000",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 Road to Boruto (English)",
       "platforms": [
@@ -312,23 +328,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1708/819e5b63b9f81090b37dfd689dd695eda073685c599c846d.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06210_00-ASIATOUNS4RTB000"
-    },
-    {
-      "id": "JP0001-PPSA01594_00-MADSTANDARTED000",
-      "name": "Riders Republic PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 653790,
-      "base_price_display": "Rp 653,790",
-      "discounted_price": 98068,
-      "discounted_price_display": "Rp 98,068",
-      "discount_percent": 85,
-      "lowest_price": 98068,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     }
   ],
   "all_time_lows": [
@@ -627,6 +626,22 @@
       "store_url": "https://store.playstation.com/en-id/product/JP0082-PPSA08664_00-0783148264580163"
     },
     {
+      "id": "EP0001-CUSA05625_00-ASIAACEMPIRE0000",
+      "name": "Assassin's Creed Origins - Digital Standard Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+      "platforms": [
+        "PS4"
+      ],
+      "base_price": 731490,
+      "base_price_display": "Rp 731,490",
+      "discounted_price": 109723,
+      "discounted_price_display": "Rp 109,723",
+      "discount_percent": 85,
+      "lowest_price": 109723,
+      "is_all_time_low": true,
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/0220/mEgt1tDiuDgwqMPCLIzM1gBD.jpg",
+      "store_url": "https://store.playstation.com/en-id/product/EP0001-CUSA05625_00-ASIAACEMPIRE0000"
+    },
+    {
       "id": "EP0700-CUSA06210_00-ASIATOUNS4RTB000",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 Road to Boruto (English)",
       "platforms": [
@@ -641,23 +656,6 @@
       "is_all_time_low": true,
       "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1708/819e5b63b9f81090b37dfd689dd695eda073685c599c846d.jpg",
       "store_url": "https://store.playstation.com/en-id/product/EP0700-CUSA06210_00-ASIATOUNS4RTB000"
-    },
-    {
-      "id": "JP0001-PPSA01594_00-MADSTANDARTED000",
-      "name": "Riders Republic PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "base_price": 653790,
-      "base_price_display": "Rp 653,790",
-      "discounted_price": 98068,
-      "discounted_price_display": "Rp 98,068",
-      "discount_percent": 85,
-      "lowest_price": 98068,
-      "is_all_time_low": true,
-      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2218/d7c697eccf7676fc03c6119c77cc473d5bc57e051fe50a1a.jpg",
-      "store_url": "https://store.playstation.com/en-id/product/JP0001-PPSA01594_00-MADSTANDARTED000"
     }
   ]
 }
